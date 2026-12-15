@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boston Air Quality: quick-start</title>
+<style>
+@page{size:letter;margin:0.4in}
+*{box-sizing:border-box}
+body{margin:0;font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1f2933;background:#f3f4f6}
+.page{width:8.5in;max-width:100%;margin:16px auto;background:#fff;padding:0.4in;border:1px solid #d5d9de}
+@media print{body{background:#fff}.page{margin:0;border:0;padding:0;width:auto}.noprint{display:none}}
+h1{font-size:20px;margin:0 0 2px}
+.sub{color:#52606d;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{margin:0;border:1px solid #c5cbd3;border-radius:4px;overflow:hidden;background:#fff}
+figure .img{height:2.15in;overflow:hidden;border-bottom:1px solid #e1e5ea;position:relative}
+figure img{width:100%;display:block}
+figcaption{padding:7px 10px}
+figcaption b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#1f4e79;color:#fff;font-size:11px;margin-right:6px}
+figcaption strong{font-size:13px}
+figcaption p{margin:4px 0 0;color:#3e4c59}
+.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;margin-top:12px}
+.box{border:1px solid #c5cbd3;border-radius:4px;padding:8px 12px}
+.box h2{font-size:13px;margin:0 0 4px}
+.box ul{margin:0;padding-left:16px}.box li{margin:2px 0}
+.cant{background:#fff8ec;border-color:#f0d9b5}
+.foot{margin-top:10px;color:#7b8794;font-size:10px}
+.noprint{text-align:center;margin:10px}
+</style></head><body>
+<p class="noprint"><button onclick="print()">Print or save as PDF</button></p>
+<div class="page">
+<h1>Boston Air Quality: quick-start</h1>
+<p class="sub">Check and graph your Clarity air sensor data in four steps. It runs in your web browser and nothing is uploaded.</p>
+<div class="grid">
+<figure><div class="img"><img src="docs/img/1-load.png" alt="Import button and the three-step bar"></div><figcaption><b>1</b><strong>Load your files</strong><p>Click <em>Import CSV files</em> and pick your Clarity hourly exports, for example one per month. The bar under the title shows which step you're on.</p></figcaption></figure>
+<figure><div class="img"><img src="docs/img/2-timeseries.png" alt="Time series chart with AQI colour bands and the sensor list"></div><figcaption><b>2</b><strong>Pick what to look at</strong><p>Choose a measurement (PM2.5 is the most common) and tick sensors on the right. Coloured bands show the EPA air quality category. Use <em>Name your sensors</em> to replace IDs with place names.</p></figcaption></figure>
+<figure><div class="img"><img src="docs/img/3-flags.png" alt="QA flags tab with plain-language flag names"></div><figcaption><b>3</b><strong>Review the flags</strong><p>The QA flags tab lists readings worth a second look, such as "Stuck at zero" or "Humid air, PM may read high", with what to do about each. Nothing is deleted.</p></figcaption></figure>
+<figure><div class="img"><img src="docs/img/4-compare.png" alt="Sensor versus reference monitor comparison"></div><figcaption><b>4</b><strong>Compare and download</strong><p><em>Compare with reference</em> shows how a sensor lines up with an official monitor. Dots above the dashed line mean the sensor reads high. Every tab has PNG and CSV download buttons.</p></figcaption></figure>
+</div>
+<div class="cols">
+<div class="box"><h2>Words you'll see</h2><ul>
+<li><b>Raw / calibrated:</b> what the sensor measured / Clarity's adjusted value, closer to official monitors.</li>
+<li><b>Reference monitor:</b> an official-grade instrument; the yardstick.</li>
+<li><b>Colocation:</b> a sensor placed next to a reference monitor to compare them.</li>
+<li><b>Offset:</b> how much higher (+) or lower (−) a sensor reads than the reference, on average.</li>
+<li><b>24-hour rolling mean:</b> the average of the last 24 hours. The PM2.5 AQI uses 24-hour averages.</li>
+</ul></div>
+<div class="box cant"><h2>What this can and can't tell you</h2><ul>
+<li><b>Can:</b> show when and where readings were higher, how sensors compare, and which readings need a second look.</li>
+<li><b>Can't:</b> prove where pollution came from. Hourly values in an AQI colour band are a prompt to look closer, not an official AQI.</li>
+<li>Low-cost sensors in this dataset read about 2 to 4 µg/m³ higher than the reference monitor when side by side.</li>
+</ul></div>
+</div>
+<p class="foot">Boston Air Quality v1.2 · Johns Hopkins University with the City of Boston Environment Department · Full user guide: the "User guide" button in the tool.</p>
+</div></body></html>

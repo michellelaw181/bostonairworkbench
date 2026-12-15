@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boston Air Workbench</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f6ef;color:#172f2b;font:15px/1.5 'Inter',Arial,sans-serif}.wrap{width:min(1330px,92%);margin:auto}header{background:#133f38;color:#fafbf2;border-bottom:4px solid #bad387}.head,.intro,.dataset,.actions,.legend,.filters{display:flex;align-items:center;gap:15px}.head{height:70px;justify-content:space-between}.brand{font-size:21px;font-weight:700;letter-spacing:-.8px;display:flex;align-items:center;gap:12px}.mark{display:grid;place-items:center;width:35px;height:35px;border-radius:10px;background:#c5dd98;color:#214b3b;font: bold 36px/1 Georgia}button,select{font:inherit;color:inherit;cursor:pointer}button{background:#fff;border:1px solid #d1d9cb;border-radius:7px;padding:8px 13px;font-weight:600}button:hover{filter:brightness(.95)}header button{background:transparent;color:white;border-color:#648379}.intro{justify-content:space-between;margin:40px 0 24px}.eyebrow,th,.axis,.filters label{font-size:11px;letter-spacing:1.6px;font-weight:700;color:#597066}.eyebrow{color:#47725d}h1,h2,p{margin:0}h1{font:500 clamp(38px,4.4vw,69px)/1.15 Georgia,serif;letter-spacing:-2.7px;margin:7px 0}p{color:#5c6961}.primary{background:#195046;color:white;padding:12px 19px}.dataset{gap:10px;border-top:1px solid #d7ddcf;border-bottom:1px solid #d7ddcf;padding:12px 0;font-size:13px;flex-wrap:wrap}.dataset small{margin-left:auto;color:#687668}.dot{width:8px;height:8px;background:#689b61;border-radius:50%}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.stat,.panel{background:#fefefa;border:1px solid #d7ddcf;border-radius:13px}.stat{padding:15px 18px;position:relative}.stat:first-child{background:#e6eedf}.stat label{display:block;font-size:13px;color:#4c6354}.stat strong{display:block;font:500 34px/1.2 Georgia;margin-top:5px}.stat small{color:#617264}.workspace{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(246px,1fr);gap:17px}.panel{padding:24px}h2{font:500 29px/1.25 Georgia,serif;letter-spacing:-.8px;margin:4px 0 12px}.filters{align-items:end;flex-wrap:wrap}.filters label{letter-spacing:.2px}.filters select{display:block;padding:7px;border:1px solid #d4dbcf;border-radius:6px;background:white;max-width:100%;font-size:13px}.axis{margin-top:18px;letter-spacing:.5px}canvas{width:100%;height:225px;display:block}.legend{flex-wrap:wrap;gap:8px;font-size:12px}.swatch{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}.actions{margin-top:18px;flex-wrap:wrap;gap:6px}.actions button,#more{font-size:12px}.sensor{display:flex;align-items:center;gap:8px;padding:12px 0;border-bottom:1px solid #dde3d7;cursor:pointer}.sensor small{display:block;color:#657469}.sensor input{accent-color:#235d4a}.sensor b{font-family:monospace}.sensor em{margin-left:auto;font:500 20px Georgia}.note{background:#edf2e6;border-radius:8px;padding:12px 15px;margin-top:19px}.note p,aside p{font-size:13px}.quality{margin:18px 0}.quality p{font-size:14px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;margin:16px 0 4px}td,th{text-align:left;border-bottom:1px solid #e2e7db;padding:9px;font-size:13px}th{letter-spacing:.5px;color:#667666}td:last-child{color:#875421}footer{padding:16px 0 32px;color:#6f7c71;font-size:12px}dialog{max-width:min(570px,92vw);border:1px solid #bccbb5;border-radius:14px;padding:28px;color:inherit}dialog::backdrop{background:#17392e66}li{margin-bottom:10px}.close{float:right}#status:not(:empty){padding:10px}#sensors{max-height:365px;overflow:auto}@media(max-width:800px){.workspace{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.intro{align-items:flex-start;flex-direction:column;margin-top:24px}.panel{padding:17px}.head{height:60px}.brand{font-size:17px}.dataset small{margin:0}.wrap{width:94%}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Boston Air Quality</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f6ef;color:#172f2b;font:15px/1.5 'Inter',Arial,sans-serif}.wrap{width:min(1330px,92%);margin:auto}header{background:#133f38;color:#fafbf2;border-bottom:4px solid #bad387}.head,.intro,.dataset,.actions,.legend,.filters{display:flex;align-items:center;gap:15px}.head{height:70px;justify-content:space-between}.brand{font-size:21px;font-weight:700;letter-spacing:-.8px;display:flex;align-items:center;gap:12px}.mark{display:grid;place-items:center;width:35px;height:35px;border-radius:10px;background:#c5dd98;color:#214b3b;font: bold 36px/1 Georgia}button,select{font:inherit;color:inherit;cursor:pointer}button{background:#fff;border:1px solid #d1d9cb;border-radius:7px;padding:8px 13px;font-weight:600}button:hover{filter:brightness(.95)}header button{background:transparent;color:white;border-color:#648379}.intro{justify-content:space-between;margin:40px 0 24px}.eyebrow,th,.axis,.filters label{font-size:11px;letter-spacing:1.6px;font-weight:700;color:#597066}.eyebrow{color:#47725d}h1,h2,p{margin:0}h1{font:500 clamp(38px,4.4vw,69px)/1.15 Georgia,serif;letter-spacing:-2.7px;margin:7px 0}p{color:#5c6961}.primary{background:#195046;color:white;padding:12px 19px}.dataset{gap:10px;border-top:1px solid #d7ddcf;border-bottom:1px solid #d7ddcf;padding:12px 0;font-size:13px;flex-wrap:wrap}.dataset small{margin-left:auto;color:#687668}.dot{width:8px;height:8px;background:#689b61;border-radius:50%}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.stat,.panel{background:#fefefa;border:1px solid #d7ddcf;border-radius:13px}.stat{padding:15px 18px;position:relative}.stat:first-child{background:#e6eedf}.stat label{display:block;font-size:13px;color:#4c6354}.stat strong{display:block;font:500 34px/1.2 Georgia;margin-top:5px}.stat small{color:#617264}.workspace{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(246px,1fr);gap:17px}.panel{padding:24px}h2{font:500 29px/1.25 Georgia,serif;letter-spacing:-.8px;margin:4px 0 12px}.filters{align-items:end;flex-wrap:wrap}.filters label{letter-spacing:.2px}.filters select{display:block;padding:7px;border:1px solid #d4dbcf;border-radius:6px;background:white;max-width:100%;font-size:13px}.axis{margin-top:18px;letter-spacing:.5px}canvas{width:100%;height:225px;display:block}.legend{flex-wrap:wrap;gap:8px;font-size:12px}.swatch{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}.actions{margin-top:18px;flex-wrap:wrap;gap:6px}.actions button,#more{font-size:12px}.sensor{display:flex;align-items:center;gap:8px;padding:12px 0;border-bottom:1px solid #dde3d7;cursor:pointer}.sensor small{display:block;color:#657469}.sensor input{accent-color:#235d4a}.sensor b{font-family:monospace}.sensor em{margin-left:auto;font:500 20px Georgia}.note{background:#edf2e6;border-radius:8px;padding:12px 15px;margin-top:19px}.note p,aside p{font-size:13px}.quality{margin:18px 0}.quality p{font-size:14px}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;margin:16px 0 4px}td,th{text-align:left;border-bottom:1px solid #e2e7db;padding:9px;font-size:13px}th{letter-spacing:.5px;color:#667666}td:last-child{color:#875421}footer{padding:16px 0 32px;color:#6f7c71;font-size:12px}dialog{max-width:min(570px,92vw);border:1px solid #bccbb5;border-radius:14px;padding:28px;color:inherit}dialog::backdrop{background:#17392e66}li{margin-bottom:10px}.close{float:right}#status:not(:empty){padding:10px}#sensors{max-height:365px;overflow:auto}@media(max-width:800px){.workspace{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}.intro{align-items:flex-start;flex-direction:column;margin-top:24px}.panel{padding:17px}.head{height:60px}.brand{font-size:17px}.dataset small{margin:0}.wrap{width:94%}}
 
 /* The dataset, figure and review table share the same report margins. */
 body{background:#f4f6f8;color:#1d3042;font-family:Roboto,Arial,sans-serif}
@@ -84,28 +84,155 @@ td,th{padding:6px 9px;font-size:13px}
 dialog{border-radius:4px;border-color:#c5cbd3}
 footer{font-size:12px;color:#7b8794;padding:10px 0 28px}
 .mini button{font-size:12px}
+
+/* v1.2 additions: first-run steps, explainers, new tabs, names */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:6px 0 4px;padding:0;border:1px solid #c5cbd3;background:#fff;border-radius:3px}
+.steps li{margin:0;padding:9px 14px;display:flex;gap:10px;align-items:flex-start;border-left:1px solid #e1e5ea;color:#52606d;font-size:13px}
+.steps li:first-child{border-left:0}
+.steps li>b{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#e4e7eb;color:#3e4c59;font-size:12px}
+.steps li span{display:block;font-weight:600;color:#1f2933}
+.steps li small{display:block;font-size:12px}
+.steps li.current{background:#eaf2fa;box-shadow:inset 0 -3px 0 #1f4e79}
+.steps li.current>b{background:#1f4e79;color:#fff}
+.steps li.done>b{background:#3f7d4e;color:#fff}
+.steps button.link,.linkbtn{background:none;border:0;padding:0;color:#1f4e79;text-decoration:underline;font-size:12px;font-weight:500}
+.explain{font-size:13px;color:#1f2933;margin:0 0 6px;background:#f7f8fa;border-left:3px solid #1f4e79;padding:6px 10px}
+details.how{font-size:12px;color:#52606d;margin:0 0 10px}
+details.how summary{cursor:pointer;color:#1f4e79;font-weight:500}
+details.how p,details.how li{font-size:12px;color:#52606d;margin:4px 0}
+.tag{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.3px;padding:0 5px;border-radius:3px;margin-left:6px;vertical-align:1px;text-transform:uppercase}
+.tag.ref{background:#e3ecf7;color:#1f4e79}.tag.com{background:#eef2e6;color:#4a6131}
+.sensor.off{opacity:.55}
+.sensor small.nm{color:#8a4b14}
+.grouphead{font-size:11px;font-weight:700;color:#52606d;margin:12px 0 0;text-transform:uppercase;letter-spacing:.4px}
+.row{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin-bottom:8px}
+.row label{font-size:12px;color:#43596b;font-weight:600}
+.row select,.row input[type=number]{display:block;padding:6px;border:1px solid #bbc8d1;border-radius:3px;background:#fff;font-size:13px;margin-top:3px;max-width:320px}
+.row input[type=number]{width:80px}
+.cards{display:flex;flex-wrap:wrap;gap:0;border:1px solid #d5d9de;margin:8px 0 10px;background:#fff}
+.cards div{padding:6px 14px;border-left:1px solid #e1e5ea}.cards div:first-child{border-left:0}
+.cards b{display:block;font-size:18px;font-weight:600}.cards small{font-size:11px;color:#52606d}
+.canvas-tall{height:320px!important}
+.readout{font-size:13px;margin-top:8px;color:#1f2933;min-height:20px}
+.days span[tabindex]{cursor:pointer}.days span:focus{outline:2px solid #1f2933;outline-offset:1px}
+.flagkey td:first-child{white-space:nowrap;font-weight:600}
+.flagkey td{vertical-align:top;color:#1f2933!important}
+.namesdlg table input{width:100%;padding:4px 6px;border:1px solid #c5cbd3;border-radius:3px;font:inherit}
+dialog{max-height:88vh;overflow:auto}
+dialog h3{font-size:14px;margin:16px 0 6px}
+dialog .steps{grid-template-columns:1fr;margin:10px 0}
+dialog .steps li{border-left:0;border-top:1px solid #e1e5ea}dialog .steps li:first-child{border-top:0}
+.cant{background:#fff8ec;border:1px solid #f0d9b5;padding:8px 12px;font-size:13px;margin-top:10px}
+.cant p{font-size:13px;color:#1f2933}
+td.pos{color:#8a4b14!important}td.neg{color:#1f4e79!important}
+@media(max-width:800px){.steps{grid-template-columns:1fr}.steps li{border-left:0;border-top:1px solid #e1e5ea}}
 </style></head><body>
-<header><div class="wrap head"><div class="brand">Boston Air Workbench <small>v1.1</small></div><button id="guide">User guide</button></div></header>
-<main class="wrap"><div class="intro"><div><h1>Sensor data review</h1><p>For Community Clean Air Grant monitoring data (Clarity Node-S hourly exports)</p></div><button class="primary" id="import">Import CSV files</button><input type="file" id="files" accept=".csv,text/csv" multiple hidden></div>
+<header><div class="wrap head"><div class="brand">Boston Air Quality <small>sensor data tool · v1.2</small></div><div><a href="quick-start.html" target="_blank" style="color:#cbd2d9;font-size:12px;margin-right:10px">Quick-start (printable)</a><button id="guide">User guide</button></div></div></header>
+<main class="wrap"><div class="intro"><div><h1>Sensor data review</h1><p>For Community Clean Air Grant monitoring data (Clarity Node-S hourly exports)</p></div><button class="primary" id="import">Import CSV files</button><input type="file" id="files" accept=".csv,text/csv" multiple hidden><input type="file" id="namefile" accept=".csv,text/csv" hidden></div>
+<ol class="steps" id="steps" aria-label="Getting started">
+<li data-step="1"><b>1</b><div><span>Load your files</span><small id="s1note">Showing the Columbus Ave sample. <button class="link" id="s1import">Import your own CSVs</button></small></div></li>
+<li data-step="2"><b>2</b><div><span>Pick what to look at</span><small>Choose a measurement below, then tick sensors on the Time series tab.</small></div></li>
+<li data-step="3"><b>3</b><div><span>Review flags and download</span><small><button class="link" id="s3go">Open QA flags</button> · every tab has download buttons.</small></div></li>
+</ol>
 <div class="dataset"><span class="dot"></span><strong id="source">Columbus Avenue sample</strong><span id="dates"></span><small>Boston local time</small></div><div id="status" role="status"></div>
-<section class="metrics" aria-label="Dataset summary" id="metrics"></section><div class="shared"><label>Measurement<select id="metric"></select></label><p class="ctx" id="ctx"></p></div><nav class="tabs" role="tablist" aria-label="Views"><button role="tab" id="t-chart" data-tab="chart" aria-selected="true">Time series</button><button role="tab" id="t-calendar" data-tab="calendar" aria-selected="false">Calendar</button><button role="tab" id="t-pattern" data-tab="pattern" aria-selected="false">Hour of day</button><button role="tab" id="t-summary" data-tab="summary" aria-selected="false">Summary stats</button><button role="tab" id="t-quality" data-tab="quality" aria-selected="false">QA flags<span class="badge" id="qbadge"></span></button></nav>
-<div class="workspace tabpanel" role="tabpanel" data-panel="chart" aria-labelledby="t-chart"><section class="panel graph"><div class="panelhead"><h2>Time series</h2></div><div class="filters"><label>View<select id="view"><option>Hourly readings</option><option>Daily means</option></select></label><label class="toggle"><input type="checkbox" id="aqi" checked> EPA AQI color bands (PM2.5)</label></div><p class="axis" id="unit"></p><canvas id="chart" role="img" aria-label="Sensor concentration time series"></canvas><div id="legend" hidden></div><div class="keys" id="aqikey"></div><details class="exports"><summary>Export</summary><div class="actions"><button id="png">Chart image (PNG)</button><button id="csv">Readings with flags (CSV)</button><button id="plotcsv">Plotted values (CSV)</button></div></details></section>
-<aside class="panel"><h2>Sensors</h2><p style="font-size:12px">Check to include. Mean is for the full period.</p><div id="sensors"></div><div class="note"><b>Notes</b><p>Gaps are missing hours. Peaks at the same time across sensors usually point to a shared source.</p></div></aside></div>
-<section class="panel tabpanel" role="tabpanel" data-panel="calendar" aria-labelledby="t-calendar" hidden><h2>Calendar</h2><p class="hint">Daily means, Boston local days. Hover a day for the value and hour count. Faded days have fewer than 18 hourly values.</p><div class="filters"><label>Sensor<select id="calsensor"></select></label></div><div class="cal" id="cal"></div><div class="keys" id="calkey"></div><div class="mini"><button id="calcsv">Calendar values (CSV)</button></div></section>
-<section class="panel tabpanel" role="tabpanel" data-panel="pattern" aria-labelledby="t-pattern" hidden><h2>Hour-of-day profile</h2><p class="hint">Mean by hour (Boston local time) across the checked sensors, weekdays and weekends separately.</p><canvas id="hourly" role="img" aria-label="Average concentration by hour of day, weekdays and weekends"></canvas><div class="keys" id="hkey"></div><div class="mini"><button id="hourcsv">Hourly pattern (CSV)</button></div></section>
-<section class="panel tabpanel" role="tabpanel" data-panel="summary" aria-labelledby="t-summary" hidden><h2>Summary statistics</h2><p class="hint" id="statnote"></p><div class="scroll"><table class="stats"><thead><tr><th>Sensor</th><th>Hours</th><th>Coverage</th><th>Mean</th><th>Median</th><th>98th pct (hourly)</th><th>Max hourly</th><th>Max daily mean</th><th>Days over 35 µg/m³</th><th>Flagged rows</th></tr></thead><tbody id="stats"></tbody></table></div><div class="mini"><button id="statcsv">Summary table (CSV)</button></div></section>
-<section class="panel quality tabpanel" role="tabpanel" data-panel="quality" aria-labelledby="t-quality" hidden><h2>QA flags</h2><p id="qnote"></p><div class="scroll"><table><thead><tr><th>Sensor ID</th><th>Boston time</th><th>Reading</th><th>Review flag</th></tr></thead><tbody id="quality"></tbody></table></div><button id="more" hidden>Show more</button></section><footer>Boston Air Workbench v1.1 · Johns Hopkins University (EN.660.455/655) with the City of Boston Environment Department · Files are processed in your browser and are not uploaded.</footer></main>
-<dialog><button class="close" aria-label="Close guide">×</button><h2>User guide</h2><ol><li><b>Load your measurements.</b> Choose one or more hourly Clarity CSVs in one import. Each import replaces the current session. Files are processed on this device.</li><li><b>Choose a measurement.</b> The Measurement menu at the top applies to every tab. Raw and calibrated fields are separate. Only populated concentration columns appear.</li><li><b>Compare the sensors.</b> Toggle sensor IDs. Daily means use available hourly values within each Boston calendar day. Plot data includes the number of contributing hours.</li><li><b>Review flags.</b> Missing values, duplicate sensor-hours, three identical consecutive hours, isolated spikes, and ambient humidity above 75% for PM are marked. A spike is a reading more than three times both adjacent hours (minimum increase of 5 measurement units), with neighbors within 20% or 1 unit. Flags are prompts for review. A peak alone cannot identify its source.</li><li><b>Export.</b> Readings CSV preserves input columns and adds flags for the selected measurement and sensors. Plot data exports the averages or hourly points shown. Chart PNG saves the current view.</li><li><b>Read the color bands.</b> For PM2.5, the chart shades the EPA 2024 AQI categories (Good up to 9.0, Moderate up to 35.4, Unhealthy for Sensitive Groups up to 55.4 µg/m³, and so on). The categories are defined for 24-hour averages, so hourly points above a band are a prompt to look closer, not an official AQI.</li><li><b>Use the calendar.</b> Each square is a daily mean in Boston time. Faded squares have fewer than 18 hours of data (under 75% complete). Hover a square to see its value and hour count.</li><li><b>Check the daily pattern.</b> Hour-of-day averages, split into weekdays and weekends, show when pollution usually rises, for example during rush hour.</li><li><b>Compare with the summary table.</b> Mean, median, 98th percentile (nearest rank), maximum hour, highest complete-day mean, and for PM2.5 the number of complete days with a mean above 35 µg/m³, the level of EPA’s 24-hour standard. This is a screening count, not a regulatory determination.</li></ol><p>Coverage counts unique hours with usable measurements divided by the expected hours between each sensor’s first and last timestamps. Duplicate values within an hour are averaged once for analysis.</p></dialog><script>'use strict';
+<section class="metrics" aria-label="Dataset summary" id="metrics"></section><div class="shared"><label>Measurement<select id="metric"></select></label><p class="ctx" id="ctx"></p></div>
+<nav class="tabs" role="tablist" aria-label="Views"><button role="tab" id="t-chart" data-tab="chart" aria-selected="true">Time series</button><button role="tab" id="t-calendar" data-tab="calendar" aria-selected="false">Calendar</button><button role="tab" id="t-pattern" data-tab="pattern" aria-selected="false">Hour of day</button><button role="tab" id="t-scatter" data-tab="scatter" aria-selected="false">Scatter</button><button role="tab" id="t-compare" data-tab="compare" aria-selected="false">Compare with reference</button><button role="tab" id="t-rawcal" data-tab="rawcal" aria-selected="false">Raw vs calibrated</button><button role="tab" id="t-summary" data-tab="summary" aria-selected="false">Summary stats</button><button role="tab" id="t-quality" data-tab="quality" aria-selected="false">QA flags<span class="badge" id="qbadge"></span></button></nav>
+
+<div class="workspace tabpanel" role="tabpanel" data-panel="chart" aria-labelledby="t-chart"><section class="panel graph"><div class="panelhead"><h2>Time series</h2></div>
+<p class="explain">What am I looking at? Each line is one sensor's readings over time. Coloured bands show the EPA air quality category for PM2.5.</p>
+<details class="how"><summary>How is this calculated?</summary><p>Hourly readings are plotted as reported. The 24-hour rolling mean averages the current hour and the 23 before it, and needs at least 18 of those 24 hours; it matches Clarity's own 24-hour rolling column. Daily means average the hours in each Boston calendar day.</p><p>AQI bands are defined for 24-hour averages. An hourly point inside a band is a prompt to look closer, not an official AQI.</p></details>
+<div class="filters"><label>View<select id="view"><option>Hourly readings</option><option>24-hour rolling mean</option><option>Daily means</option></select></label><label class="toggle"><input type="checkbox" id="aqi" checked> EPA AQI color bands (PM2.5)</label></div><p class="axis" id="unit"></p><canvas id="chart" role="img" aria-label="Sensor concentration time series"></canvas><div class="keys" id="legend"></div><div class="keys" id="aqikey"></div><details class="exports"><summary>Export</summary><div class="actions"><button id="png">Chart image (PNG)</button><button id="csv">Readings with flags (CSV)</button><button id="plotcsv">Plotted values (CSV)</button></div></details></section>
+<aside class="panel"><h2>Sensors</h2><p style="font-size:12px">Tick to include. Mean is for the full period. <button class="linkbtn" id="names">Name your sensors</button></p><div id="sensors"></div><div class="note"><b>Notes</b><p>Gaps in a line are missing hours. When several sensors peak at the same time, check what was happening nearby; sensor data alone cannot identify a source.</p></div></aside></div>
+
+<section class="panel tabpanel" role="tabpanel" data-panel="calendar" aria-labelledby="t-calendar" hidden><h2>Calendar</h2>
+<p class="explain">What am I looking at? Each square is one day. Its colour is that day's average, using the AQI category for PM2.5.</p>
+<details class="how"><summary>How is this calculated?</summary><p>Daily means use the hours within each Boston calendar day. Faded days have fewer than 18 hourly values (under 75% complete).</p></details>
+<div class="filters"><label>Sensor<select id="calsensor"></select></label></div><div class="cal" id="cal"></div><p class="readout" id="calread" aria-live="polite">Tap, click or tab to a day to see its value.</p><div class="keys" id="calkey"></div><div class="mini"><button id="calcsv">Calendar values (CSV)</button></div></section>
+
+<section class="panel tabpanel" role="tabpanel" data-panel="pattern" aria-labelledby="t-pattern" hidden><h2>Hour-of-day profile</h2>
+<p class="explain">What am I looking at? The average reading for each hour of the day, weekdays and weekends separately. Rush-hour bumps show up here.</p>
+<details class="how"><summary>How is this calculated?</summary><p>Mean by hour (Boston local time) across the ticked sensors.</p></details>
+<canvas id="hourly" role="img" aria-label="Average concentration by hour of day, weekdays and weekends"></canvas><div class="keys" id="hkey"></div><div class="mini"><button id="hourpng">Chart image (PNG)</button><button id="hourcsv">Hourly pattern (CSV)</button></div></section>
+
+<section class="panel tabpanel" role="tabpanel" data-panel="scatter" aria-labelledby="t-scatter" hidden><h2>Scatter plot</h2>
+<p class="explain">What am I looking at? Each dot is one hour from a ticked sensor. Use it to see whether two things rise together, for example PM2.5 and humidity.</p>
+<details class="how"><summary>How is this calculated?</summary><p>Any two numeric columns in your files can be plotted. The optional colour column shades each dot from low (light) to high (dark). r is the Pearson correlation: near 1 means they rise together, near 0 means no straight-line relationship. A relationship does not prove one causes the other.</p></details>
+<div class="row"><label>Across (x)<select id="sx"></select></label><label>Up (y)<select id="sy"></select></label><label>Colour<select id="sc"></select></label></div>
+<div class="cards" id="scards"></div><canvas id="scatter" class="canvas-tall" role="img" aria-label="Scatter plot"></canvas><div class="keys" id="skey"></div><div class="mini"><button id="scatpng">Chart image (PNG)</button><button id="scatcsv">Plotted points (CSV)</button></div></section>
+
+<section class="panel tabpanel" role="tabpanel" data-panel="compare" aria-labelledby="t-compare" hidden><h2>Compare with a reference monitor</h2>
+<p class="explain">What am I looking at? How a community sensor's readings line up with a reference monitor (an official-grade instrument) over the same hours. Dots on the dashed line mean they agree.</p>
+<details class="how"><summary>How is this calculated?</summary><p>Only hours where both have a value are used. Offset = average of (sensor minus reference), so a positive offset means the sensor reads high. r is the correlation. "Side by side only" keeps hours when the sensor's reported location was within 150 m of the reference, which is a colocation.</p><p>Clarity stores reference monitor readings in the "raw" column, so for a reference the raw value is used. The sensor uses the measurement chosen at the top if it reports it, otherwise its calibrated value.</p></details>
+<div class="row"><label>Community sensor<select id="cs"></select></label><label>Reference<select id="cr"></select></label><label class="toggle" style="font-weight:500"><input type="checkbox" id="ccol" checked> Side by side only (within 150 m)</label></div>
+<p class="hint" id="cnote"></p><div class="cards" id="ccards"></div><canvas id="cmp" class="canvas-tall" role="img" aria-label="Sensor versus reference scatter plot"></canvas><div class="keys" id="ckey"></div><div class="mini"><button id="cmppng">Chart image (PNG)</button><button id="cmpcsv">Matched hours (CSV)</button></div>
+<h2 style="margin-top:22px">Colocation offsets</h2>
+<p class="explain">Every period when a community sensor sat within 150 m of a reference monitor, found from the coordinates in your files. Use the offset to judge how far to trust each sensor.</p>
+<div class="scroll"><table class="stats"><thead><tr><th>Community sensor</th><th>Reference</th><th>Side-by-side period (Boston)</th><th>Matched hours</th><th>Sensor mean</th><th>Reference mean</th><th>Offset (sensor − ref)</th><th>r</th></tr></thead><tbody id="coloc"></tbody></table></div><p class="hint" id="colocnote"></p><div class="mini"><button id="coloccsv">Colocation offsets (CSV)</button></div></section>
+
+<section class="panel tabpanel" role="tabpanel" data-panel="rawcal" aria-labelledby="t-rawcal" hidden><h2>Raw vs calibrated</h2>
+<p class="explain">What am I looking at? Raw is what the sensor measured. Calibrated is Clarity's adjusted value, meant to better match official monitors. Red dots mark hours where the two disagree a lot.</p>
+<details class="how"><summary>How is this calculated?</summary><p>An hour is marked when raw and calibrated differ by more than the % below (of the larger value) and by more than the minimum gap. The same rule adds the "Raw and calibrated disagree" flag on the QA flags tab when a raw or calibrated measurement is chosen.</p></details>
+<div class="row"><label>Pollutant<select id="rp"></select></label><label>Sensor<select id="rs"></select></label><label>Differ by more than (%)<input type="number" id="rpct" value="50" min="1" max="95"></label><label>and by at least (units)<input type="number" id="rmin" value="5" min="0" step="0.5"></label></div>
+<canvas id="rc" role="img" aria-label="Raw and calibrated time series"></canvas><div class="keys" id="rkey"></div>
+<div class="scroll"><table class="stats"><thead><tr><th>Sensor</th><th>Hours with both</th><th>Mean raw</th><th>Mean calibrated</th><th>Mean difference (cal − raw)</th><th>Hours that disagree</th><th>Share</th></tr></thead><tbody id="rtable"></tbody></table></div><div class="mini"><button id="rcpng">Chart image (PNG)</button><button id="rccsv">Raw vs calibrated table (CSV)</button></div></section>
+
+<section class="panel tabpanel" role="tabpanel" data-panel="summary" aria-labelledby="t-summary" hidden><h2>Summary statistics</h2>
+<p class="explain">What am I looking at? One row per ticked sensor: how much data it has and its typical and highest readings.</p>
+<details class="how"><summary>How is this calculated?</summary><p id="statnote"></p><p>Coverage = hours with a value ÷ hours between the sensor's first and last reading. 98th percentile: 98% of hours were at or below this value. "Days above 35" counts complete days (18+ hours) with a PM2.5 mean of 35.5 µg/m³ or more, the start of the AQI "Unhealthy for sensitive groups" band. It is a screening count, not a regulatory determination.</p></details>
+<div class="scroll"><table class="stats"><thead><tr><th>Sensor</th><th>Type</th><th>First – last reading</th><th>Hours</th><th>Coverage</th><th>Mean</th><th>Median</th><th>98th pct (hourly)</th><th>Max hourly</th><th>Max daily mean</th><th>Days above 35 µg/m³</th><th>Flagged rows</th></tr></thead><tbody id="stats"></tbody></table></div><div class="mini"><button id="statcsv">Summary table (CSV)</button></div></section>
+
+<section class="panel quality tabpanel" role="tabpanel" data-panel="quality" aria-labelledby="t-quality" hidden><h2>QA flags</h2>
+<p class="explain">What am I looking at? Readings that deserve a second look. Nothing is deleted; flags are prompts, not verdicts.</p>
+<details class="how"><summary>What does each flag mean, and what should I do?</summary><div class="scroll"><table class="flagkey"><thead><tr><th>Flag</th><th>What it means</th><th>What should I do?</th></tr></thead><tbody id="flagkey"></tbody></table></div></details>
+<p id="qnote"></p><div class="scroll"><table><thead><tr><th>Sensor</th><th>Boston time</th><th>Reading</th><th>Review flag</th></tr></thead><tbody id="quality"></tbody></table></div><button id="more" hidden>Show more</button></section>
+<footer>Boston Air Quality v1.2 · Johns Hopkins University (EN.660.455/655) with the City of Boston Environment Department · Files are processed in your browser and are not uploaded.</footer></main>
+
+<dialog id="guidedlg"><button class="close" aria-label="Close guide">×</button><h2>User guide</h2>
+<p>This tool helps you check and graph hourly data from Clarity air sensors. Everything runs in your browser; nothing is uploaded. For a printable one-page version with pictures, open the <a href="quick-start.html" target="_blank">quick-start</a>.</p>
+<h3>Three steps</h3>
+<ol class="steps"><li><b>1</b><div><span>Load your files</span><small>Click "Import CSV files" and pick one or more Clarity hourly exports (for example, one per month). They are combined. Times are shown in Boston time.</small></div></li><li><b>2</b><div><span>Pick what to look at</span><small>Choose a measurement at the top (it applies to every tab) and tick the sensors you want on the Time series tab.</small></div></li><li><b>3</b><div><span>Review flags and download</span><small>Open QA flags to see readings worth a second look, then use the download buttons under each chart.</small></div></li></ol>
+<h3>The tabs</h3>
+<ul><li><b>Time series</b>: readings over time, with AQI colour bands for PM2.5.</li><li><b>Calendar</b>: one square per day.</li><li><b>Hour of day</b>: the typical daily cycle.</li><li><b>Scatter</b>: do two things rise together?</li><li><b>Compare with reference</b>: how a sensor lines up with an official-grade monitor, and the colocation offsets.</li><li><b>Raw vs calibrated</b>: where Clarity's adjustment changes the reading a lot.</li><li><b>Summary stats</b> and <b>QA flags</b>.</li></ul>
+<h3>Words you'll see</h3>
+<ul><li><b>Raw / calibrated</b>: raw is what the sensor measured; calibrated is adjusted by Clarity to better match official monitors.</li><li><b>Reference monitor</b>: an official-grade instrument, for example a MassDEP station. Treat it as the yardstick.</li><li><b>Colocation</b>: a sensor placed right next to a reference monitor so the two can be compared.</li><li><b>Offset</b>: how much higher (+) or lower (−) a sensor reads than the reference, on average.</li><li><b>24-hour rolling mean</b>: the average of the last 24 hours, updated every hour. The PM2.5 AQI is based on 24-hour averages.</li><li><b>µg/m³</b>: micrograms per cubic metre, the unit for particles. <b>ppb</b>: parts per billion, used for gases like NO2.</li></ul>
+<h3>Name your sensors</h3><p>Click "Name your sensors" next to the sensor list to type names, or load a two-column CSV (Datasource ID, Name). Names are saved in this browser only.</p>
+<div class="cant"><p><b>What this can and can't tell you.</b> It can show when and where readings were higher, how sensors compare, and which readings need a second look. It cannot prove where pollution came from, and the AQI colours on hourly data are a prompt to look closer, not an official AQI.</p></div></dialog>
+
+<dialog id="namesdlg" class="namesdlg"><button class="close" aria-label="Close">×</button><h2>Name your sensors</h2><p style="font-size:13px">Type a short place name for each sensor ID, or load a CSV with the columns <b>Datasource ID</b> and <b>Name</b>. Names are kept in this browser only.</p><div class="mini"><button id="nameload">Load names CSV</button><button id="namesave">Download names CSV</button><button id="nameclear">Clear all names</button></div><div class="scroll"><table><thead><tr><th>Sensor ID</th><th>Type</th><th>Name</th></tr></thead><tbody id="namerows"></tbody></table></div><div class="mini"><button class="primary" id="nameapply">Save names</button></div><p id="namestatus" style="font-size:12px"></p></dialog>
+<script src="sample-data.js"></script>
+<script>'use strict';
 const $=id=>document.getElementById(id);
-const palette=['#245e93','#aa582b','#247770','#765e92','#687530','#954c62'];
+const palette=['#245e93','#aa582b','#247770','#765e92','#687530','#954c62','#2f7fb5','#b0413e'];
 const hour=3600000, tz='America/New_York';
 const dateFmt=new Intl.DateTimeFormat('en-US',{timeZone:tz,month:'short',day:'numeric',year:'numeric'});
+const shortDate=new Intl.DateTimeFormat('en-US',{timeZone:tz,month:'short',day:'numeric'});
 const localFmt=new Intl.DateTimeFormat('en-US',{timeZone:tz,month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
 const dayFmt=new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'});
-let headers=[],records=[],groups=[],selected=new Set(),flags=[],curves=[],limit=10,share,unit,field,importSeq=0;
+const isoParts=new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZoneName:'longOffset'});
+const CONC=/1-Hour Mean .*Concentration/;
+const RH_AMB='Rel. Humidity Ambient 1-Hour Mean [%]', RH_INT='Rel. Humidity Internal 1-Hour Mean [%]';
+const WB_COLS=['Added: sensor name','Added: Boston time','Added: measurement','Added: flags','Workbench measurement','Workbench flags','Workbench Boston time','Workbench sensor name'];
+const COLOC_M=150;
+let headers=[],records=[],groups=[],meta=new Map(),selected=new Set(),flags=[],curves=[],limit=10,share,unit,field,importSeq=0,names={};
+let byId=new Map(),seriesCache=new Map(),numericCols=[];
+
+// ---- Plain-language flags ----
+const FLAGS={
+ missing:{name:'Blank reading',what:'This sensor normally reports this measurement, but the value for this hour is blank.',todo:'Check whether the sensor lost power or its connection around this time.'},
+ dup:{name:'Hour reported twice',what:'More than one row for the same sensor and hour. Charts average them once.',todo:'Check whether the same file was imported twice.'},
+ zero:{name:'Stuck at zero',what:'Exactly zero for 3 or more hours in a row.',todo:'Outdoor air is rarely exactly zero. For NO2 this often means the sensor bottoms out at low levels; for PM it may be a fault.'},
+ frozen:{name:'Same value for 6+ hours',what:'The same non-zero value for 6 or more hours in a row.',todo:'The sensor may be frozen. Compare with a nearby sensor for the same hours.'},
+ spike:{name:'Sudden one-hour jump',what:'One hour more than 3 times both neighbouring hours and at least 5 units higher, while the neighbours are close to each other. Short spikes of a few minutes are usually averaged away in hourly data, so this fires rarely.',todo:'Check whether nearby sensors jumped too. A jump at one sensor only is often a very local source or a glitch.'},
+ humid:{name:'Humid air, PM may read high',what:'Outdoor humidity above 75%. Water on particles can make PM sensors read high.',todo:'Treat PM values in this hour with caution, especially when comparing days.'},
+ humidInt:{name:'Humid air (internal sensor), PM may read high',what:'Internal sensor humidity above 75%. Used because outdoor humidity is blank in these files. Internal humidity usually reads lower than outdoor air, so some humid hours may be missed.',todo:'Treat PM values in this hour with caution, especially when comparing days.'},
+ rawcal:{name:'Raw and calibrated disagree',what:'Raw and calibrated values for this hour differ by more than the threshold set on the Raw vs calibrated tab.',todo:'Look at this hour on the Raw vs calibrated tab and compare with nearby sensors.'}
+};
+const flagName=c=>FLAGS[c]?FLAGS[c].name:c;
+
+// ---- CSV ----
 function parseCSV(text){
  const out=[]; let row=[],v='',quoted=false;
- text=text.replace(/^\uFEFF/,'');
+ text=text.replace(/^﻿/,'');
  for(let i=0;i<text.length;i++){
   const c=text[i];
   if(c==='"'){if(quoted&&text[i+1]==='"'){v+='"';i++}else quoted=!quoted}
@@ -118,113 +245,204 @@ function parseCSV(text){
  return out;
 }
 function ingest(inputs){
- let names=[],rows=[];
+ let cols=[],rows=[],skipped=0;
  for(const input of inputs){
   const [head,...body]=parseCSV(input);
   if(!head)throw Error('One file is empty.');
   const id=head.indexOf('Datasource ID'),time=head.indexOf('Time [UTC+00:00]');
-  if(id<0||time<0||!head.some(x=>/1-Hour Mean .*Concentration/.test(x)))throw Error('Choose Clarity hourly exports with Datasource ID, UTC time and concentration columns.');
-  const keep=head.map((key,i)=>[key,i]).filter(([key])=>!['Workbench measurement','Workbench flags','Workbench Boston time'].includes(key));
-  for(const [key] of keep)if(!names.includes(key))names.push(key);
+  if(id<0||time<0||!head.some(x=>CONC.test(x)))throw Error('Choose Clarity hourly exports with Datasource ID, UTC time and concentration columns.');
+  const st=head.indexOf('Source Type'),la=head.indexOf('latitude'),lo=head.indexOf('longitude');
+  const keep=head.map((key,i)=>[key,i]).filter(([key])=>!WB_COLS.includes(key));
+  for(const [key] of keep)if(!cols.includes(key))cols.push(key);
   for(const a of body){
    const t=Date.parse(a[time]);
-   if(!a[id]?.trim()||!Number.isFinite(t)||a.length!==head.length)throw Error('A row has a missing sensor ID, invalid time, or unexpected column count. Check the CSV and import again.');
-   rows.push({id:a[id].trim(),t,raw:Object.fromEntries(keep.map(([k,i])=>[k,a[i]]))});
+   if(!a[id]?.trim()||!Number.isFinite(t)||a.length!==head.length){skipped++;continue}
+   rows.push({id:a[id].trim(),t,type:st>=0?a[st]:'',lat:la>=0?numeric(a[la]):null,lon:lo>=0?numeric(a[lo]):null,raw:Object.fromEntries(keep.map(([k,i])=>[k,a[i]]))});
   }
  }
- const fields=names.filter(x=>/1-Hour Mean .*Concentration/.test(x)&&rows.some(r=>numeric(r.raw[x])!==null));
+ const fields=cols.filter(x=>CONC.test(x)&&rows.some(r=>numeric(r.raw[x])!==null));
  if(!rows.length||!fields.length)throw Error('These files contain no usable hourly concentration readings.');
- return {names,rows,fields};
+ return {cols,rows,fields,skipped};
 }
 function numeric(v){if(v==null||String(v).trim()==='')return null;const n=Number(v);return Number.isFinite(n)?n:null}
-function title(k){return k.split(' ')[0]+' · '+(/Calibrated/.test(k)?'calibrated':/Raw/.test(k)?'raw':'number concentration')}
-function shortUnit(k){return (k.match(/\[([^\]]+)\]/)?.[1]||'').replace('ug/m3','µg/m³').replace('#/cm3','#/cm³')}
+function pollutant(k){return k.split(' ')[0]}
+function title(k){if(!CONC.test(k))return k.replace(/ 1-Hour Mean/,'').replace(/\s*\[[^\]]*\]/,'');return pollutant(k)+' · '+(/Calibrated/.test(k)?'calibrated':/Raw/.test(k)?'raw':/Number/.test(k)?'number concentration':'reported')}
+function shortUnit(k){return (k.match(/\[([^\]]+)\]/)?.[1]||'').replace('ug/m3','µg/m³').replace('#/cm3','#/cm³').replace('degC','°C')}
+function counterpart(k){const o=/Calibrated/.test(k)?k.replace('Calibrated','Raw'):/Raw/.test(k)?k.replace('Raw','Calibrated'):null;return o&&headers.includes(o)?o:null}
+function bostonISO(t){const p=Object.fromEntries(isoParts.formatToParts(t).map(x=>[x.type,x.value]));return p.year+'-'+p.month+'-'+p.day+' '+p.hour+':'+p.minute+' '+(p.timeZoneName||'').replace('GMT','UTC')}
+function dist(a,b,c,d){if([a,b,c,d].some(v=>v===null))return Infinity;return Math.hypot((a-c)*111320,(b-d)*111320*Math.cos(a*Math.PI/180))}
+
+// ---- Names ----
+try{names=JSON.parse(localStorage.getItem('baw-names')||'{}')}catch(e){names={}}
+function label(id){return names[id]?names[id]+' ('+id+')':id}
+function isRef(id){return meta.get(id)?.ref}
+function typeText(id){return isRef(id)?'Reference monitor':'Community sensor'}
+
+// ---- Load ----
 function install(inputs,name){
- const d=ingest(inputs); headers=d.names;records=d.rows.sort((a,b)=>a.t-b.t);
+ const d=ingest(inputs); headers=d.cols;records=d.rows.sort((a,b)=>a.t-b.t);
+ byId=new Map();seriesCache=new Map();meta=new Map();
+ for(const r of records){if(!byId.has(r.id))byId.set(r.id,[]);byId.get(r.id).push(r)}
+ for(const [id,rs] of byId){const first=rs[0].t,last=rs.at(-1).t;meta.set(id,{ref:rs.some(r=>/REFERENCE/i.test(r.type)),first,last})}
+ numericCols=headers.filter(k=>!['latitude','longitude'].includes(k)&&!/AQI/.test(k)&&records.some(r=>numeric(r.raw[k])!==null));
  $('metric').replaceChildren(...d.fields.map(k=>new Option(title(k)+' ('+shortUnit(k)+')',k)));
  $('metric').value=d.fields.find(k=>k.startsWith('PM2.5 ')&&k.includes('Calibrated'))||d.fields[0];
- const ids=[...new Set(records.map(r=>r.id))].sort();
- selected=new Set(ids.slice(0,3));$('source').textContent=name;
+ field=$('metric').value;
+ const ids=[...byId.keys()].sort();
+ const measuring=ids.filter(id=>!isRef(id)&&byId.get(id).some(r=>numeric(r.raw[field])!==null));
+ selected=new Set((measuring.length?measuring:ids).slice(0,3));$('source').textContent=name;
  $('dates').textContent=dateFmt.format(records[0].t)+' – '+dateFmt.format(records.at(-1).t);
- analyze();
+ setupPickers();analyze();
+ return d.skipped;
 }
+function series(id,k){
+ const key=id+'\u0000'+k;if(seriesCache.has(key))return seriesCache.get(key);
+ const m=new Map();
+ for(const r of byId.get(id)||[]){const v=numeric(r.raw[k]);if(v===null)continue;const t=Math.floor(r.t/hour)*hour;const a=m.get(t)||{s:0,n:0,lat:r.lat,lon:r.lon};a.s+=v;a.n++;m.set(t,a)}
+ const out=new Map([...m].map(([t,a])=>[t,{v:a.s/a.n,lat:a.lat,lon:a.lon}]));
+ seriesCache.set(key,out);return out;
+}
+function measures(id,k){return series(id,k).size>0}
+function bestField(id,pol,prefer){
+ if(prefer&&pollutant(prefer)===pol&&measures(id,prefer))return prefer;
+ const c=headers.filter(k=>CONC.test(k)&&pollutant(k)===pol&&/Mass Concentration|Concentration (Calibrated|Raw)/.test(k)&&!/Number/.test(k));
+ const order=isRef(id)?[/Raw/,/Calibrated/]:[/Calibrated/,/Raw/];
+ for(const re of order){const k=c.find(x=>re.test(x)&&measures(id,x));if(k)return k}
+ return null;
+}
+
+// ---- Flags ----
+function rcThreshold(){return {pct:Math.min(95,Math.max(1,+$('rpct').value||50))/100,min:Math.max(0,+$('rmin').value||0)}}
+function disagree(a,b,th){return Math.abs(a-b)>Math.max(th.min,th.pct*Math.max(Math.abs(a),Math.abs(b)))}
 function analyze(){
- field=$('metric').value;unit=shortUnit(field);const map=new Map();
+ field=$('metric').value;unit=shortUnit(field);const cp=counterpart(field),th=rcThreshold(),pm=field.startsWith('PM');const map=new Map();
  for(const r of records){
   if(!map.has(r.id))map.set(r.id,new Map());
   const bins=map.get(r.id),t=Math.floor(r.t/hour)*hour;
-  if(!bins.has(t))bins.set(t,{t,rows:[],values:[],flags:[]});
+  if(!bins.has(t))bins.set(t,{t,rows:[],values:[],cvals:[],flags:[]});
   const b=bins.get(t);b.rows.push(r);const v=numeric(r.raw[field]);if(v!==null)b.values.push(v);
+  if(cp){const c=numeric(r.raw[cp]);if(c!==null)b.cvals.push(c)}
  }
+ const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
  groups=Array.from(map,([id,bins])=>{
-  const hours=[...bins.values()];for(const b of hours)b.v=b.values.length?b.values.reduce((a,c)=>a+c,0)/b.values.length:null;
-  let run=0;
+  const hours=[...bins.values()];for(const b of hours){b.v=avg(b.values);b.c=avg(b.cvals)}
+  const measured=hours.some(b=>b.v!==null);
+  let zrun=0,frun=0;
   for(let i=0;i<hours.length;i++){
-   const b=hours[i],p=hours[i-1],n=hours[i+1];
-   if(b.rows.length>1)b.flags.push('Duplicate sensor-hour');
-   run=b.v!==null&&p&&p.t+hour===b.t&&p.v===b.v?run+1:1;
-   if(run===3)for(const item of hours.slice(i-2,i+1))item.flags.push('Flatline');
-   if(run>3)b.flags.push('Flatline');
-   if(p&&n&&p.t+hour===b.t&&b.t+hour===n.t&&[p.v,b.v,n.v].every(v=>v!==null)&&b.v>3*Math.max(p.v,n.v)&&b.v-Math.max(p.v,n.v)>5&&Math.abs(p.v-n.v)<=Math.max(1,.2*Math.max(p.v,n.v)))b.flags.push('Possible spike');
+   const b=hours[i],p=hours[i-1],n=hours[i+1],contig=p&&p.t+hour===b.t;
+   if(b.rows.length>1)b.flags.push('dup');
+   zrun=b.v===0?(contig&&p.v===0?zrun+1:1):0;
+   if(zrun===3)for(const item of hours.slice(i-2,i+1))item.flags.push('zero');else if(zrun>3)b.flags.push('zero');
+   frun=b.v!==null&&b.v!==0?(contig&&p.v===b.v?frun+1:1):0;
+   if(frun===6)for(const item of hours.slice(i-5,i+1))item.flags.push('frozen');else if(frun>6)b.flags.push('frozen');
+   if(p&&n&&contig&&b.t+hour===n.t&&[p.v,b.v,n.v].every(v=>v!==null)&&b.v>3*Math.max(p.v,n.v)&&b.v-Math.max(p.v,n.v)>5&&Math.abs(p.v-n.v)<=Math.max(1,.2*Math.max(p.v,n.v)))b.flags.push('spike');
+   if(cp&&b.v!==null&&b.c!==null&&disagree(b.v,b.c,th))b.flags.push('rawcal');
   }
   for(const b of hours)for(const r of b.rows){
    r.flags=[...b.flags];
-   if(numeric(r.raw[field])===null)r.flags.push('Missing value');
-   if(field.startsWith('PM')&&numeric(r.raw['Rel. Humidity Ambient 1-Hour Mean [%]'])>75)r.flags.push('High ambient humidity');
+   if(measured&&numeric(r.raw[field])===null)r.flags.push('missing');
+   if(pm){const amb=numeric(r.raw[RH_AMB]);if(amb!==null){if(amb>75)r.flags.push('humid')}else if(numeric(r.raw[RH_INT])>75)r.flags.push('humidInt')}
   }
   const vals=hours.filter(b=>b.v!==null), expected=(hours.at(-1).t-hours[0].t)/hour+1;
-  return {id,hours,valid:vals.length,expected,mean:vals.length?vals.reduce((s,b)=>s+b.v,0)/vals.length:null};
- }).sort((a,b)=>a.id.localeCompare(b.id));
+  return {id,hours,measured,valid:vals.length,expected,mean:vals.length?vals.reduce((s,b)=>s+b.v,0)/vals.length:null};
+ }).sort((a,b)=>(isRef(a.id)-isRef(b.id))||label(a.id).localeCompare(label(b.id)));
  limit=10;render();
 }
+function rolling(hours){
+ const vals=hours.filter(b=>b.v!==null);const out=[];let j=0,s=0;
+ if(!vals.length)return out;
+ const start=hours[0].t,end=hours.at(-1).t;let i=0;
+ for(let t=start;t<=end;t+=hour){
+  while(i<vals.length&&vals[i].t<=t){s+=vals[i].v;i++}
+  while(j<i&&vals[j].t<=t-24*hour){s-=vals[j].v;j++}
+  const n=i-j;out.push({x:t,y:n>=18?s/n:null,n,key:bostonISO(t)});
+ }
+ return out;
+}
 function el(tag,text){const node=document.createElement(tag);node.textContent=text??'';return node}
+function colorOf(id){return palette[groups.findIndex(g=>g.id===id)%palette.length]}
 function render(){
- const active=groups.filter(g=>selected.has(g.id));const num=active.reduce((s,g)=>s+g.valid,0),expected=active.reduce((s,g)=>s+g.expected,0);
+ const active=groups.filter(g=>selected.has(g.id));const num=active.reduce((s,g)=>s+g.valid,0),expected=active.filter(g=>g.measured).reduce((s,g)=>s+g.expected,0);
  share=records.filter(r=>selected.has(r.id));flags=share.filter(r=>r.flags.length);
- const stats=[['Hourly observations',num.toLocaleString(),'unique sensor-hours'],['Sensors in view',active.length+' / '+groups.length,'selected monitors'],['Data coverage',expected?(100*num/expected).toFixed(1)+'%':'—','within sensor date ranges'],['Flagged readings',flags.length.toLocaleString(),'available for review']];
+ const stats=[['Hourly observations',num.toLocaleString(),'hours with a value'],['Sensors in view',active.length+' / '+groups.length,'ticked sensors'],['Data coverage',expected?(100*num/expected).toFixed(1)+'%':'—','within each sensor\'s dates'],['Flagged readings',flags.length.toLocaleString(),'worth a second look']];
  $('metrics').replaceChildren(...stats.map(([l,v,n])=>{const d=el('div');d.className='stat';d.append(el('label',l),el('strong',v),el('small',n));return d}));
- const daily=$('view').selectedIndex===1;
- curves=active.map(g=>{
-  let pts=g.hours.map(b=>({x:b.t,y:b.v,n:b.v===null?0:1,key:new Date(b.t).toISOString()}));
-  if(daily){const bins=new Map();for(const b of pts){const key=dayFmt.format(b.x);if(!bins.has(key))bins.set(key,{x:Date.parse(key+'T12:00:00Z'),sum:0,n:0,key});const a=bins.get(key);if(b.y!==null){a.sum+=b.y;a.n++}}pts=[...bins.values()].map(b=>({...b,y:b.n?b.sum/b.n:null}))}
-  return {id:g.id,pts,color:palette[groups.indexOf(g)%palette.length]};
+ const mode=$('view').selectedIndex;
+ curves=active.filter(g=>g.measured).map(g=>{
+  let pts;
+  if(mode===1)pts=rolling(g.hours);
+  else{pts=g.hours.map(b=>({x:b.t,y:b.v,n:b.v===null?0:1,key:bostonISO(b.t)}));
+   if(mode===2){const bins=new Map();for(const b of pts){const key=dayFmt.format(b.x);if(!bins.has(key))bins.set(key,{x:Date.parse(key+'T12:00:00Z'),sum:0,n:0,key});const a=bins.get(key);if(b.y!==null){a.sum+=b.y;a.n++}}pts=[...bins.values()].map(b=>({...b,y:b.n?b.sum/b.n:null}))}}
+  return {id:g.id,pts,color:colorOf(g.id)};
  });
- $('unit').textContent=title(field)+' ('+unit+')';
- $('sensors').replaceChildren(...groups.map((g,i)=>{
-  const l=el('label');l.className='sensor';const cb=el('input');cb.type='checkbox';cb.style.accentColor=palette[i%palette.length];l.style.borderLeft='3px solid '+palette[i%palette.length];cb.checked=selected.has(g.id);cb.onchange=()=>{cb.checked?selected.add(g.id):selected.delete(g.id);limit=10;render()};
-  const info=el('span');info.append(el('b',g.id),el('small',g.valid.toLocaleString()+' hours · '+(g.expected-g.valid).toLocaleString()+' missing'));
-  const mean=el('em',g.mean===null?'—':g.mean.toFixed(1)+' '+unit);mean.title='Mean in '+unit;mean.setAttribute('aria-label','Mean '+mean.textContent+' '+unit);l.append(cb,info,mean);return l;
- }));
- $('legend').replaceChildren(...curves.map(c=>{const s=el('span'),i=el('i');i.className='swatch';i.style.background=c.color;s.append(i,c.id);return s}));
- $('qnote').textContent=flags.length+' flagged rows for '+title(field)+'. All original readings are retained.';
+ $('unit').textContent=title(field)+' ('+unit+')'+(mode===1?' · 24-hour rolling mean':mode===2?' · daily means':'');
+ const list=[];let lastRef=null;
+ for(const g of groups){
+  const ref=!!isRef(g.id);if(ref!==lastRef){list.push(el('p',ref?'Reference monitors':'Community sensors'));list.at(-1).className='grouphead';lastRef=ref}
+  const c=colorOf(g.id),l=el('label');l.className='sensor'+(g.measured?'':' off');const cb=el('input');cb.type='checkbox';cb.style.accentColor=c;l.style.borderLeft='3px solid '+c;cb.checked=selected.has(g.id);cb.onchange=()=>{cb.checked?selected.add(g.id):selected.delete(g.id);limit=10;setStep(2);render()};
+  const m=meta.get(g.id),info=el('span'),b=el('b',names[g.id]||g.id),tag=el('span',ref?'Ref':'Sensor');tag.className='tag '+(ref?'ref':'com');b.append(tag);
+  const sub=g.measured?el('small',(names[g.id]?g.id+' · ':'')+shortDate.format(m.first)+' – '+shortDate.format(m.last)+' · '+g.valid.toLocaleString()+' h · '+(g.expected-g.valid).toLocaleString()+' missing'):el('small','Does not report '+title(field)+(ref?'. See Compare with reference.':''));
+  if(!g.measured)sub.className='nm';
+  info.append(b,sub);
+  const mean=el('em',g.mean===null?'—':g.mean.toFixed(1)+' '+unit);mean.title='Mean in '+unit;l.append(cb,info,mean);list.push(l);
+ }
+ $('sensors').replaceChildren(...list);
+ $('legend').replaceChildren(...curves.map(c=>{const s=el('span'),i=el('i');i.style.background=c.color;s.append(i,label(c.id));return s}));
+ const off=active.filter(g=>!g.measured).length;
+ $('qnote').textContent=flags.length.toLocaleString()+' flagged rows for '+title(field)+'. All original readings are kept.'+(off?' '+off+' ticked sensor'+(off>1?'s do':' does')+' not report this measurement, so '+(off>1?'they are':'it is')+' not flagged as blank.':'');
  table();draw();extras();
 }
 function table(){
- $('quality').replaceChildren(...flags.slice(0,limit).map(r=>{const tr=el('tr');tr.append(...[r.id,localFmt.format(r.t),r.raw[field]||'—',r.flags.join(', ')].map(s=>el('td',s)));return tr}));
+ $('quality').replaceChildren(...flags.slice(0,limit).map(r=>{const tr=el('tr');tr.append(...[label(r.id),localFmt.format(r.t),r.raw[field]||'—'].map(s=>el('td',s)));const td=el('td',r.flags.map(flagName).join(', '));td.title=r.flags.map(c=>flagName(c)+': '+(FLAGS[c]?.todo||'')).join('\n');tr.append(td);return tr}));
  $('more').hidden=flags.length<=limit;
 }
+
+// ---- Canvas helpers ----
+function canvasCtx(cv,hDefault){const w=Math.max(220,cv.clientWidth),h=cv.clientHeight||hDefault,scale=window.devicePixelRatio||1;cv.width=w*scale;cv.height=h*scale;const ctx=cv.getContext('2d');ctx.scale(scale,scale);ctx.fillStyle='#ffffff';ctx.fillRect(0,0,w,h);ctx.font='11px Arial';return {ctx,w,h}}
+function nice(lo,hi){if(!(hi>lo)){hi=lo+1}const span=hi-lo,step=Math.pow(10,Math.floor(Math.log10(span/4)));const s=[1,2,2.5,5,10].map(m=>m*step).find(m=>span/m<=5)||step*10;return [Math.floor(lo/s)*s,Math.ceil(hi/s)*s,s]}
+function axes(ctx,w,h,x0,x1,y0,y1,{xfmt=v=>String(+v.toFixed(2)),xlab='',ylab='',left=44,timeX=false}={}){
+ const [ylo,yhi,ys]=nice(y0,y1);let [xlo,xhi,xs]=nice(x0,x1);
+ if(timeX){xlo=x0;xhi=x1>x0?x1:x0+hour;xs=(xhi-xlo)/5}
+ const X=v=>left+(w-left-16)*(v-xlo)/(xhi-xlo),Y=v=>h-36-(h-54)*(v-ylo)/(yhi-ylo);
+ ctx.fillStyle='#617368';ctx.strokeStyle='#e0e6ec';
+ for(let v=ylo;v<=yhi+ys/2;v+=ys){const y=Y(v);ctx.textAlign='right';ctx.fillText(String(+v.toFixed(2)),left-5,y+4);ctx.beginPath();ctx.moveTo(left,y);ctx.lineTo(w-16,y);ctx.stroke()}
+ for(let v=xlo;v<=xhi+xs/2;v+=xs){const x=X(v);ctx.textAlign='center';ctx.fillText(xfmt(v),x,h-20);ctx.beginPath();ctx.moveTo(x,18);ctx.lineTo(x,h-36);ctx.stroke()}
+ ctx.textAlign='center';ctx.fillStyle='#3e4c59';if(xlab)ctx.fillText(xlab,left+(w-left-16)/2,h-5);
+ if(ylab){ctx.save();ctx.translate(10,18+(h-54)/2);ctx.rotate(-Math.PI/2);ctx.fillText(ylab,0,0);ctx.restore()}
+ ctx.textAlign='left';ctx.beginPath();ctx.rect(left,18,w-left-16,h-54);ctx.clip();return {X,Y,xlo,xhi,ylo,yhi};
+}
 function draw(){
- const cv=$('chart'),w=Math.max(220,cv.clientWidth),h=225,scale=window.devicePixelRatio||1;
- cv.width=w*scale;cv.height=h*scale;const ctx=cv.getContext('2d');ctx.scale(scale,scale);ctx.fillStyle='#ffffff';ctx.fillRect(0,0,w,h);
+ const {ctx,w,h}=canvasCtx($('chart'),225);
  let min=Infinity,max=-Infinity,top=0,bottom=0;
  for(const c of curves)for(const p of c.pts){min=Math.min(min,p.x);max=Math.max(max,p.x);if(p.y!==null){top=Math.max(top,p.y);bottom=Math.min(bottom,p.y)}}
- if(!Number.isFinite(min)){ctx.fillStyle='#52675a';ctx.fillText('Select a sensor to view its readings.',30,100);return}
+ if(!Number.isFinite(min)){ctx.fillStyle='#52675a';ctx.fillText('Tick a sensor that reports this measurement to see its readings.',30,100);return}
  top=Math.ceil(top/4)*4||4;const X=v=>38+(w-56)*(v-min)/(max-min||1),Y=v=>h-32-(h-50)*(v-bottom)/(top-bottom);
  if($('aqi').checked&&isPM25()){ctx.globalAlpha=.16;for(const [lo,hi,,col] of AQI){if(hi<=bottom||lo>=top)continue;const y1=Y(Math.min(hi,top)),y2=Y(Math.max(lo,bottom));ctx.fillStyle=col;ctx.fillRect(38,y1,w-54,y2-y1)}ctx.globalAlpha=1}
- ctx.font='11px Arial';for(let i=0;i<=4;i++){const n=bottom+(top-bottom)*i/4,y=Y(n);ctx.fillStyle='#617368';ctx.fillText(String(+n.toFixed(1)),2,y+4);ctx.strokeStyle='#e0e6ec';ctx.beginPath();ctx.moveTo(38,y);ctx.lineTo(w-16,y);ctx.stroke()}
+ for(let i=0;i<=4;i++){const n=bottom+(top-bottom)*i/4,y=Y(n);ctx.fillStyle='#617368';ctx.fillText(String(+n.toFixed(1)),2,y+4);ctx.strokeStyle='#e0e6ec';ctx.beginPath();ctx.moveTo(38,y);ctx.lineTo(w-16,y);ctx.stroke()}
  for(let i=0;i<4;i++){const t=min+(max-min)*i/3;ctx.textAlign=i===3?'right':i===0?'left':'center';ctx.fillText(dateFmt.format(t).split(',')[0],X(t),h-7)}ctx.textAlign='left';
- for(const c of curves){ctx.strokeStyle=c.color;ctx.fillStyle=c.color;ctx.lineWidth=1.75;ctx.beginPath();let prev=null;for(const b of c.pts){if(b.y===null){prev=null;continue}const x=X(b.x),y=Y(b.y);if(prev===null||b.x-prev>($('view').selectedIndex?86400000:hour)){ctx.moveTo(x,y);ctx.fillRect(x-.8,y-.8,1.6,1.6)}else ctx.lineTo(x,y);prev=b.x}ctx.stroke()}
+ const gap=$('view').selectedIndex===2?86400000*1.5:hour*1.5;
+ for(const c of curves){ctx.strokeStyle=c.color;ctx.fillStyle=c.color;ctx.lineWidth=1.75;ctx.beginPath();let prev=null;for(const b of c.pts){if(b.y===null){prev=null;continue}const x=X(b.x),y=Y(b.y);if(prev===null||b.x-prev>gap){ctx.moveTo(x,y);ctx.fillRect(x-.8,y-.8,1.6,1.6)}else ctx.lineTo(x,y);prev=b.x}ctx.stroke()}
 }
 function download(blob,name){const a=el('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)}
 function saveCSV(rows,name){const quote=v=>'"'+String(v??'').replaceAll('"','""')+'"';download(new Blob([rows.map(r=>r.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),name)}
-$('csv').onclick=()=>saveCSV([[...headers,'Workbench Boston time','Workbench measurement','Workbench flags'],...share.map(r=>[...headers.map(k=>r.raw[k]),localFmt.format(r.t),field,r.flags.join(' | ')])],'reviewed-readings.csv');
-$('plotcsv').onclick=()=>saveCSV([['Sensor','Period ('+($('view').selectedIndex?'Boston date':'UTC')+')',field,'Contributing hours','Flagged input rows'],...curves.flatMap(c=>{const counts=new Map();for(const r of flags)if(r.id===c.id){const k=$('view').selectedIndex?dayFmt.format(r.t):new Date(Math.floor(r.t/hour)*hour).toISOString();counts.set(k,(counts.get(k)||0)+1)}return c.pts.map(b=>[c.id,b.key,b.y,b.n,counts.get(b.key)||0])})],'plot-data.csv');
-$('png').onclick=()=>{const cv=$('chart'),out=document.createElement('canvas');out.width=cv.width;const scale=window.devicePixelRatio||1;out.height=cv.height+(90+curves.length*17)*scale;const c=out.getContext('2d');c.scale(scale,scale);c.fillStyle='#ffffff';c.fillRect(0,0,out.width,out.height);c.fillStyle='#173f36';c.font='bold 16px Arial';c.fillText($('unit').textContent,12,23);c.font='12px Arial';c.fillText($('view').value+' · Boston time · '+$('source').textContent,12,45);c.drawImage(cv,0,54,cv.width/scale,cv.height/scale);curves.forEach((s,i)=>{c.fillStyle=s.color;c.fillRect(12,288+17*i,17,3);c.fillText(s.id,34,293+17*i)});out.toBlob(b=>download(b,'boston-air-chart.png'))};
-$('guide').onclick=()=>document.querySelector('dialog').showModal();document.querySelector('.close').onclick=()=>document.querySelector('dialog').close();
-$('more').onclick=()=>{limit+=50;table()};$('view').onchange=render;$('metric').onchange=analyze;$('import').onclick=()=>$('files').click();
-$('files').onchange=async e=>{const list=[...e.target.files];if(!list.length)return;const seq=++importSeq;$('status').textContent='Reading files on this device…';try{const inputs=await Promise.all(list.map(f=>f.text()));if(seq!==importSeq)return;install(inputs,list.length===1?list[0].name:list.length+' Clarity files');$('status').textContent=records.length.toLocaleString()+' input rows loaded.'}catch(err){$('status').textContent=err.message}finally{e.target.value=''}};
-window.addEventListener('resize',()=>{if(groups.length)draw()});
-// ---- Added features: AQI bands, calendar, daily pattern, summary statistics ----
+function savePNG(cv,heading,sub,items,name){
+ const scale=window.devicePixelRatio||1,out=document.createElement('canvas');const extra=64+Math.ceil(items.length/2)*17+10;
+ out.width=cv.width;out.height=cv.height+extra*scale;const c=out.getContext('2d');c.scale(scale,scale);c.fillStyle='#ffffff';c.fillRect(0,0,out.width,out.height);
+ c.fillStyle='#173f36';c.font='bold 16px Arial';c.fillText(heading,12,23);c.font='12px Arial';c.fillText(sub,12,43);c.drawImage(cv,0,52,cv.width/scale,cv.height/scale);
+ const base=52+cv.height/scale+14,colW=(cv.width/scale)/2;
+ items.forEach(([text,color],i)=>{const x=12+(i%2)*colW,y=base+17*Math.floor(i/2);c.fillStyle=color;c.fillRect(x,y-4,17,4);c.fillStyle='#173f36';c.fillText(text,x+22,y)});
+ out.toBlob(b=>download(b,name));setStep(3);
+}
+$('csv').onclick=()=>{setStep(3);saveCSV([[...headers,'Added: sensor name','Added: Boston time','Added: measurement','Added: flags'],...share.map(r=>[...headers.map(k=>r.raw[k]),names[r.id]||'',bostonISO(r.t),field,r.flags.map(flagName).join(' | ')])],'reviewed-readings.csv')};
+$('plotcsv').onclick=()=>{setStep(3);const mode=$('view').selectedIndex;saveCSV([['Sensor','Sensor name',mode===2?'Boston date':'Boston time',field+(mode===1?' (24-hour rolling mean)':mode===2?' (daily mean)':''),'Contributing hours'],...curves.flatMap(c=>c.pts.map(b=>[c.id,names[c.id]||'',b.key,b.y===null?'':b.y.toFixed(3),b.n]))],'plot-data.csv')};
+$('png').onclick=()=>savePNG($('chart'),$('unit').textContent,$('view').value+' · Boston time · '+$('source').textContent,curves.map(s=>[label(s.id),s.color]),'boston-air-chart.png');
+$('guide').onclick=()=>$('guidedlg').showModal();
+for(const d of document.querySelectorAll('dialog'))d.querySelector('.close').onclick=()=>d.close();
+$('more').onclick=()=>{limit+=50;table()};$('view').onchange=render;$('metric').onchange=()=>{setStep(2);analyze()};$('import').onclick=$('s1import').onclick=()=>$('files').click();
+$('s3go').onclick=()=>showTab('quality',true);
+$('files').onchange=async e=>{const list=[...e.target.files];if(!list.length)return;const seq=++importSeq;$('status').textContent='Reading files on this device…';try{const inputs=await Promise.all(list.map(f=>f.text()));if(seq!==importSeq)return;const skipped=install(inputs,list.length===1?list[0].name:list.length+' Clarity files');$('status').textContent=records.length.toLocaleString()+' input rows loaded from '+list.length+' file'+(list.length>1?'s':'')+'.'+(skipped?' '+skipped.toLocaleString()+' row'+(skipped>1?'s were':' was')+' skipped because of a missing sensor ID, an unreadable time or the wrong number of columns.':'');$('s1note').textContent='Loaded '+$('source').textContent+'.';setStep(2)}catch(err){$('status').textContent=err.message}finally{e.target.value=''}};
+window.addEventListener('resize',()=>{if(groups.length)redrawVisible()});
+
+// ---- AQI, calendar, daily pattern, summary ----
 const AQI=[[0,9.0,'Good','#00b140'],[9.0,35.4,'Moderate','#f2d600'],[35.4,55.4,'Unhealthy for sensitive groups','#ff7e00'],[55.4,125.4,'Unhealthy','#e5261f'],[125.4,225.4,'Very unhealthy','#8f3f97'],[225.4,Infinity,'Hazardous','#7e0023']];
 const hourFmt=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour:'numeric',hourCycle:'h23'});
 const wdFmt=new Intl.DateTimeFormat('en-US',{timeZone:tz,weekday:'short'});
@@ -237,7 +455,7 @@ function pooled(ids){const m=new Map();for(const g of groups)if(ids.includes(g.i
 function dailyOf(series){const m=new Map();for(const p of series){const k=dayFmt.format(p.t);const a=m.get(k)||{s:0,n:0};a.s+=p.v;a.n++;m.set(k,a)}return [...m].map(([k,a])=>({k,v:a.s/a.n,n:a.n})).sort((a,b)=>a.k<b.k?-1:1)}
 function extras(){
  $('aqi').disabled=!isPM25();
- aqiKey();fillCalSelect();calendar();hourly();stats();context();
+ aqiKey();fillCalSelect();calendar();hourly();stats();context();flagKey();redrawVisible();
 }
 function aqiKey(){
  const box=$('aqikey');
@@ -245,18 +463,18 @@ function aqiKey(){
  box.replaceChildren(...AQI.slice(0,4).map(([lo,hi,name,col])=>{const s=el('span');const i=el('i');i.style.background=col;i.style.opacity='.55';s.append(i,name+' ('+(hi===Infinity?'>'+lo:'≤'+hi)+')');return s}),el('span','EPA 2024 PM2.5 AQI, µg/m³ (24-hour basis)'));
 }
 function fillCalSelect(){
- const sel=$('calsensor'),ids=groups.map(g=>g.id),key=ids.join('|');
+ const sel=$('calsensor'),ids=groups.filter(g=>g.measured).map(g=>g.id),key=ids.join('|')+JSON.stringify(names);
  if(sel.dataset.key===key)return;
  const prev=sel.value;sel.dataset.key=key;
- sel.replaceChildren(new Option('Selected sensors (average)','__sel'),...ids.map(id=>new Option(id,id)));
+ sel.replaceChildren(new Option('Ticked sensors (average)','__sel'),...ids.map(id=>new Option(label(id),id)));
  sel.value=ids.includes(prev)?prev:'__sel';
 }
 function calIds(){const v=$('calsensor').value;return v&&v!=='__sel'?[v]:[...selected]}
 function seq(t){const a=[227,238,247],b=[18,64,107];return 'rgb('+a.map((x,i)=>Math.round(x+(b[i]-x)*t)).join(',')+')'}
 function calendar(){
  const ids=calIds(),days=dailyOf(pooled(ids)),box=$('cal'),key=$('calkey');
- const label=$('calsensor').value==='__sel'?(ids.length+' selected sensor'+(ids.length===1?'':'s')):ids[0];
- calRows=days.map(d=>[d.k,label,d.v.toFixed(2),d.n,d.n>=COMPLETE?'yes':'no',isPM25()?aqiOf(d.v)[2]:'']);
+ const lab=$('calsensor').value==='__sel'?(ids.length+' ticked sensor'+(ids.length===1?'':'s')):label(ids[0]);
+ calRows=days.map(d=>[d.k,lab,d.v.toFixed(2),d.n,d.n>=COMPLETE?'yes':'no',isPM25()?aqiOf(d.v)[2]:'']);
  if(!days.length){box.replaceChildren(el('p','No readings for this selection.'));key.replaceChildren();return}
  const map=new Map(days.map(d=>[d.k,d])),vals=days.map(d=>d.v),lo=Math.min(...vals),hi=Math.max(...vals);
  const first=days[0].k,last=days[days.length-1].k;let y=+first.slice(0,4),m=+first.slice(5,7);const ly=+last.slice(0,4),lm=+last.slice(5,7);
@@ -275,7 +493,10 @@ function calendar(){
     if(isPM25()){const a=aqiOf(rec.v);bg=a[3];dark=AQI.indexOf(a)<=1}else{const t=hi>lo?(rec.v-lo)/(hi-lo):.5;bg=seq(t);dark=t<.55}
     s.style.background=bg;s.style.color=dark?'#1d3042':'#ffffff';
     if(rec.n<COMPLETE)s.className='thin';
-    s.title=dateFmt.format(Date.parse(k+'T12:00:00Z'))+': '+rec.v.toFixed(1)+' '+unit+' daily mean, '+rec.n+' of 24 hours'+(isPM25()?' · '+aqiOf(rec.v)[2]:'');
+    const text=dateFmt.format(Date.parse(k+'T12:00:00Z'))+': '+rec.v.toFixed(1)+' '+unit+' daily mean, '+rec.n+' of 24 hours'+(isPM25()?' · '+aqiOf(rec.v)[2]:'');
+    s.title=text;s.tabIndex=0;s.setAttribute('role','button');s.setAttribute('aria-label',text);
+    s.onclick=s.onfocus=()=>{$('calread').textContent=text};
+    s.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('calread').textContent=text}};
    }else s.title='No data';
    grid.append(s);
   }
@@ -283,7 +504,7 @@ function calendar(){
   m++;if(m>12){m=1;y++}
  }
  box.replaceChildren(...months);
- if(isPM25()){key.replaceChildren(...AQI.slice(0,4).map(([,,name,col])=>{const s=el('span'),i=el('i');i.style.background=col;s.append(i,name);return s}),el('span','Faded = under 18 hours of data'))}
+ if(isPM25()){key.replaceChildren(...AQI.slice(0,4).map(([,hi,name,col])=>{const s=el('span'),i=el('i');i.style.background=col;s.append(i,name+' (≤'+hi+')');return s}),el('span','Faded = under 18 hours of data'))}
  else{const s=el('span');const g=el('i');g.className='grad';s.append(fmt(lo)+' '+unit,g,fmt(hi)+' '+unit);key.replaceChildren(s,el('span','Faded = under 18 hours of data'))}
 }
 function hourly(){
@@ -291,16 +512,13 @@ function hourly(){
  for(const p of series){const h=+hourFmt.format(p.t)%24,d=wdFmt.format(p.t),b=(d==='Sat'||d==='Sun')?we:wk;b[h].s+=p.v;b[h].n++}
  hourRows=wk.map((a,h)=>[h,a.n?(a.s/a.n).toFixed(2):'',a.n,we[h].n?(we[h].s/we[h].n).toFixed(2):'',we[h].n]);
  hourCurves=[{name:'Weekdays',color:'#245e93',pts:wk.map((a,h)=>({x:h,y:a.n?a.s/a.n:null}))},{name:'Weekends',color:'#aa582b',pts:we.map((a,h)=>({x:h,y:a.n?a.s/a.n:null}))}];
- drawHourly();
  $('hkey').replaceChildren(...hourCurves.map(c=>{const s=el('span'),i=el('i');i.style.background=c.color;i.style.height='3px';s.append(i,c.name);return s}),el('span','Boston local time · '+unit),...(we.every(a=>!a.n)?[el('span','(no weekend data in this file)')]:[]),...(wk.every(a=>!a.n)?[el('span','(no weekday data in this file)')]:[]));
 }
 function drawHourly(){
- const cv=$('hourly'),w=Math.max(220,cv.clientWidth),h=225,scale=window.devicePixelRatio||1;
- cv.width=w*scale;cv.height=h*scale;const ctx=cv.getContext('2d');ctx.scale(scale,scale);ctx.fillStyle='#ffffff';ctx.fillRect(0,0,w,h);
+ const {ctx,w,h}=canvasCtx($('hourly'),225);
  let top=0;for(const c of hourCurves)for(const p of c.pts)if(p.y!==null)top=Math.max(top,p.y);
- if(!top){ctx.fillStyle='#52675a';ctx.font='12px Arial';ctx.fillText('No sensors checked.',20,100);return}
+ if(!top){ctx.fillStyle='#52675a';ctx.font='12px Arial';ctx.fillText('No sensors ticked.',20,100);return}
  top=Math.ceil(top/4)*4||4;const X=v=>38+(w-56)*v/23,Y=v=>h-32-(h-50)*v/top;
- ctx.font='11px Arial';
  for(let i=0;i<=4;i++){const n=top*i/4,y=Y(n);ctx.fillStyle='#617368';ctx.textAlign='left';ctx.fillText(String(+n.toFixed(1)),2,y+4);ctx.strokeStyle='#e0e6ec';ctx.beginPath();ctx.moveTo(38,y);ctx.lineTo(w-16,y);ctx.stroke()}
  const lab=['12a','3a','6a','9a','12p','3p','6p','9p'];
  for(let i=0;i<8;i++){ctx.fillStyle='#617368';ctx.textAlign='center';ctx.fillText(lab[i],X(i*3),h-8)}ctx.textAlign='left';
@@ -313,37 +531,181 @@ function stats(){
   const vals=g.hours.filter(b=>b.v!==null).map(b=>b.v).sort((a,b)=>a-b);
   const days=dailyOf(g.hours.filter(b=>b.v!==null).map(b=>({t:b.t,v:b.v}))),full=days.filter(d=>d.n>=COMPLETE);
   const maxDay=full.length?Math.max(...full.map(d=>d.v)):null;
-  const over=pm?full.filter(d=>d.v>35).length:null;
-  const nflag=flags.filter(r=>r.id===g.id).length;
-  return [g.id,g.valid,g.expected?100*g.valid/g.expected:null,g.mean,pct(vals,.5),pct(vals,.98),vals.length?vals[vals.length-1]:null,maxDay,over,nflag];
+  const over=pm&&g.measured?full.filter(d=>d.v>=35.5).length:null;
+  const nflag=flags.filter(r=>r.id===g.id).length,m=meta.get(g.id);
+  return [label(g.id),typeText(g.id),dateFmt.format(m.first)+' – '+dateFmt.format(m.last),g.valid,g.measured&&g.expected?100*g.valid/g.expected:null,g.mean,pct(vals,.5),pct(vals,.98),vals.length?vals[vals.length-1]:null,maxDay,over,nflag];
  });
- $('stats').replaceChildren(...statRows.map(r=>{const tr=el('tr');tr.append(el('td',r[0]),el('td',r[1].toLocaleString()),el('td',r[2]===null?'—':r[2].toFixed(1)+'%'),...[3,4,5,6,7].map(i=>el('td',fmt(r[i]))),el('td',r[8]===null?'—':String(r[8])),el('td',r[9].toLocaleString()));return tr}));
- $('statnote').textContent=title(field)+' in '+unit+'. Daily means use Boston calendar days; only days with at least 18 hours count toward “Max daily mean”'+(pm?' and “Days over 35”.':'.');
+ $('stats').replaceChildren(...statRows.map(r=>{const tr=el('tr');tr.append(el('td',r[0]),el('td',r[1]),el('td',r[2]),el('td',r[3].toLocaleString()),el('td',r[4]===null?'not reported':r[4].toFixed(1)+'%'),...[5,6,7,8,9].map(i=>el('td',fmt(r[i]))),el('td',r[10]===null?'—':String(r[10])),el('td',r[11].toLocaleString()));return tr}));
+ $('statnote').textContent=title(field)+' in '+unit+'. Daily means use Boston calendar days; only days with at least 18 hours count toward “Max daily mean”'+(pm?' and “Days above 35”.':'.');
 }
+function flagKey(){$('flagkey').replaceChildren(...Object.values(FLAGS).map(f=>{const tr=el('tr');tr.append(el('td',f.name),el('td',f.what),el('td',f.todo));return tr}))}
 $('aqi').onchange=()=>{draw();aqiKey()};
 $('calsensor').onchange=calendar;
 $('calcsv').onclick=()=>saveCSV([['Boston date','Sensor(s)','Daily mean ('+unit+')','Hours of data','At least 18 hours','AQI category (PM2.5 only)'],...calRows],'calendar-daily-means.csv');
 $('hourcsv').onclick=()=>saveCSV([['Hour (Boston, 0-23)','Weekday mean ('+unit+')','Weekday hours','Weekend mean ('+unit+')','Weekend hours'],...hourRows],'hourly-pattern.csv');
-$('statcsv').onclick=()=>saveCSV([['Sensor','Hours','Coverage %','Mean','Median','98th percentile (hourly)','Max hourly','Max daily mean (18+ h)','Days over 35 (PM2.5)','Flagged rows'],...statRows.map(r=>[r[0],r[1],r[2]===null?'':r[2].toFixed(1),...[3,4,5,6,7].map(i=>r[i]===null?'':r[i].toFixed(2)),r[8]===null?'':r[8],r[9]])],'summary-statistics.csv');
-window.addEventListener('resize',()=>{if(groups.length)drawHourly()});
+$('hourpng').onclick=()=>savePNG($('hourly'),'Hour-of-day profile · '+title(field)+' ('+unit+')','Ticked sensors: '+[...selected].map(label).join(', '),hourCurves.map(c=>[c.name,c.color]),'hour-of-day.png');
+$('statcsv').onclick=()=>saveCSV([['Sensor','Type','First – last reading','Hours','Coverage %','Mean','Median','98th percentile (hourly)','Max hourly','Max daily mean (18+ h)','Days above 35 µg/m³ (PM2.5, mean ≥ 35.5)','Flagged rows'],...statRows.map(r=>[r[0],r[1],r[2],r[3],r[4]===null?'':r[4].toFixed(1),...[5,6,7,8,9].map(i=>r[i]===null?'':r[i].toFixed(2)),r[10]===null?'':r[10],r[11]])],'summary-statistics.csv');
 
-// ---- Tabs ----
-const TABS=['chart','calendar','pattern','summary','quality'];
+// ---- Scatter ----
+let scatPts=[];
+function setupPickers(){
+ const opt=k=>new Option(title(k)+(shortUnit(k)?' ('+shortUnit(k)+')':''),k);
+ const sx=$('sx'),sy=$('sy'),sc=$('sc');
+ sx.replaceChildren(...numericCols.map(opt));sy.replaceChildren(...numericCols.map(opt));sc.replaceChildren(new Option('None',''),...numericCols.map(opt));
+ sx.value=numericCols.includes(RH_INT)?RH_INT:numericCols.includes(RH_AMB)?RH_AMB:numericCols[0];
+ sy.value=numericCols.find(k=>k.startsWith('PM2.5 1-Hour')&&/Calibrated/.test(k))||numericCols[1]||numericCols[0];
+ const temp=numericCols.find(k=>/^Temperature/.test(k));sc.value=temp||'';
+ const pols=[...new Set(headers.filter(k=>CONC.test(k)&&/Calibrated/.test(k)&&counterpart(k)).map(pollutant))].filter(p=>{const c=headers.find(k=>CONC.test(k)&&pollutant(k)===p&&/Calibrated/.test(k));return [...byId.keys()].some(id=>measures(id,c)&&measures(id,counterpart(c)))});
+ $('rp').replaceChildren(...pols.map(p=>new Option(p,p)));
+ fillCompare();fillRawcal();
+}
+function corr(xs,ys){const n=xs.length;if(n<3)return null;let mx=0,my=0;for(let i=0;i<n;i++){mx+=xs[i];my+=ys[i]}mx/=n;my/=n;let sxy=0,sxx=0,syy=0;for(let i=0;i<n;i++){const a=xs[i]-mx,b=ys[i]-my;sxy+=a*b;sxx+=a*a;syy+=b*b}return sxx&&syy?{r:sxy/Math.sqrt(sxx*syy),slope:sxy/sxx,icept:my-sxy/sxx*mx,mx,my}:null}
+function ramp(t){const a=[[253,231,37],[94,201,98],[33,145,140],[59,82,139],[68,1,84]];t=Math.min(1,Math.max(0,t))*(a.length-1);const i=Math.min(a.length-2,Math.floor(t)),f=t-i;return 'rgb('+a[i].map((v,j)=>Math.round(v+(a[i+1][j]-v)*f)).join(',')+')'}
+function cards(box,items){box.replaceChildren(...items.map(([v,l])=>{const d=el('div');d.append(el('b',v),el('small',l));return d}))}
+function scatter(){
+ const kx=$('sx').value,ky=$('sy').value,kc=$('sc').value;scatPts=[];
+ for(const id of selected)for(const r of byId.get(id)||[]){const x=numeric(r.raw[kx]),y=numeric(r.raw[ky]);if(x===null||y===null)continue;scatPts.push({id,t:r.t,x,y,c:kc?numeric(r.raw[kc]):null})}
+ const {ctx,w,h}=canvasCtx($('scatter'),320);
+ const c=corr(scatPts.map(p=>p.x),scatPts.map(p=>p.y));
+ cards($('scards'),[[scatPts.length.toLocaleString(),'hours plotted'],[c?c.r.toFixed(2):'—','correlation (r)'],[c?(c.slope>=0?'+':'')+c.slope.toFixed(2):'—','change in y per 1 unit of x']]);
+ if(!scatPts.length){ctx.fillStyle='#52675a';ctx.fillText('No hours where the ticked sensors report both columns.',30,100);$('skey').replaceChildren();return}
+ const xs=scatPts.map(p=>p.x),ys=scatPts.map(p=>p.y);
+ const A=axes(ctx,w,h,Math.min(...xs),Math.max(...xs),Math.min(0,...ys),Math.max(...ys),{xlab:title(kx)+' ('+shortUnit(kx)+')',ylab:title(ky)+' ('+shortUnit(ky)+')'});
+ const cs=scatPts.map(p=>p.c).filter(v=>v!==null),clo=cs.length?Math.min(...cs):0,chi=cs.length?Math.max(...cs):1;
+ ctx.globalAlpha=.55;for(const p of scatPts){ctx.fillStyle=kc?(p.c===null?'#c5cbd3':ramp((p.c-clo)/((chi-clo)||1))):colorOf(p.id);ctx.fillRect(A.X(p.x)-1.6,A.Y(p.y)-1.6,3.2,3.2)}ctx.globalAlpha=1;
+ if(c){ctx.strokeStyle='#1f2933';ctx.setLineDash([]);ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(A.X(A.xlo),A.Y(c.icept+c.slope*A.xlo));ctx.lineTo(A.X(A.xhi),A.Y(c.icept+c.slope*A.xhi));ctx.stroke()}
+ if(kc){const s=el('span'),g=el('i');g.className='grad';g.style.background='linear-gradient(90deg,'+[0,.25,.5,.75,1].map(ramp).join(',')+')';s.append('Colour: '+title(kc)+' '+fmt(clo)+' ',g,' '+fmt(chi)+' '+shortUnit(kc));$('skey').replaceChildren(s,el('span','Black line = best-fit straight line'))}
+ else $('skey').replaceChildren(...[...selected].map(id=>{const s=el('span'),i=el('i');i.style.background=colorOf(id);s.append(i,label(id));return s}),el('span','Black line = best-fit straight line'));
+}
+for(const id of ['sx','sy','sc'])$(id).onchange=scatter;
+$('scatpng').onclick=()=>savePNG($('scatter'),title($('sy').value)+' vs '+title($('sx').value),'Ticked sensors · '+$('source').textContent,$('sc').value?[]:[...selected].map(id=>[label(id),colorOf(id)]),'scatter.png');
+$('scatcsv').onclick=()=>saveCSV([['Sensor','Sensor name','Boston time',$('sx').value,$('sy').value,$('sc').value||'(no colour column)'],...scatPts.map(p=>[p.id,names[p.id]||'',bostonISO(p.t),p.x,p.y,p.c??''])],'scatter-points.csv');
+
+// ---- Compare with reference + colocation ----
+let cmpRows=[],colocRows=[];
+function fillCompare(){
+ const ids=[...byId.keys()].sort((a,b)=>label(a).localeCompare(label(b)));
+ const refs=ids.filter(isRef),coms=ids.filter(id=>!isRef(id));
+ const cs=$('cs'),cr=$('cr'),pc=cs.value,pr=cr.value;
+ cs.replaceChildren(...coms.map(id=>new Option(label(id),id)),...(refs.length?[new Option('— reference monitors —','',false,false)]:[]),...refs.map(id=>new Option(label(id),id)));
+ cs.querySelector('option[value=""]')?.setAttribute('disabled','');
+ cr.replaceChildren(...refs.map(id=>new Option(label(id),id)),...(coms.length?[new Option('— community sensors —','')]:[]),...coms.map(id=>new Option(label(id),id)));
+ cr.querySelector('option[value=""]')?.setAttribute('disabled','');
+ // default: the reference with the most colocated hours, and its longest colocated sensor
+ colocation();
+ const best=colocRows.slice().sort((a,b)=>b.n-a.n)[0];
+ cr.value=ids.includes(pr)?pr:best?best.ref:(refs[0]||coms[0]);
+ cs.value=ids.includes(pc)?pc:best?best.id:coms[0];
+}
+function compare(){
+ const sid=$('cs').value,rid=$('cr').value,pol=pollutant(field);
+ const sk=bestField(sid,pol,field),rk=bestField(rid,pol,null),onlyColoc=$('ccol').checked;
+ const {ctx,w,h}=canvasCtx($('cmp'),320);cmpRows=[];
+ if(!sk||!rk||sid===rid){$('cnote').textContent=sid===rid?'Pick two different sensors.':(!sk?label(sid):label(rid))+' does not report '+pol+'. Choose a different measurement at the top or another sensor.';cards($('ccards'),[]);$('ckey').replaceChildren();ctx.fillStyle='#52675a';ctx.fillText('Nothing to compare.',30,100);return}
+ const S=series(sid,sk),R=series(rid,rk);
+ for(const [t,s] of S){const r=R.get(t);if(!r)continue;const d=dist(s.lat,s.lon,r.lat,r.lon);if(onlyColoc&&!(d<=COLOC_M))continue;cmpRows.push({t,s:s.v,r:r.v,d})}
+ $('cnote').textContent='Sensor: '+title(sk)+' · Reference: '+title(rk)+' ('+shortUnit(sk)+').'+(onlyColoc?' Only hours when the two were within '+COLOC_M+' m.':' All hours when both reported, wherever they were.');
+ const c=corr(cmpRows.map(p=>p.r),cmpRows.map(p=>p.s));
+ const off=cmpRows.length?cmpRows.reduce((a,p)=>a+p.s-p.r,0)/cmpRows.length:null;
+ const period=cmpRows.length?shortDate.format(cmpRows[0].t)+' – '+dateFmt.format(cmpRows.at(-1).t):'—';
+ cards($('ccards'),[[cmpRows.length.toLocaleString(),'matched hours'],[period,'period (Boston)'],[c?fmt(c.my,1):'—','sensor mean'],[c?fmt(c.mx,1):'—','reference mean'],[off===null?'—':(off>=0?'+':'')+off.toFixed(1),'offset (sensor − ref)'],[c?c.r.toFixed(2):'—','correlation (r)']]);
+ if(!cmpRows.length){ctx.fillStyle='#52675a';ctx.fillText(onlyColoc?'These two were never within '+COLOC_M+' m at the same time. Untick "Side by side only" to compare all hours.':'No hours when both reported.',30,100);$('ckey').replaceChildren();return}
+ const all=cmpRows.flatMap(p=>[p.s,p.r]),hi=Math.max(...all),lo=Math.min(0,...all);
+ const A=axes(ctx,w,h,lo,hi,lo,hi,{xlab:'Reference: '+label(rid)+' ('+shortUnit(rk)+')',ylab:'Sensor: '+label(sid)});
+ ctx.strokeStyle='#52606d';ctx.setLineDash([5,4]);ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(A.X(A.xlo),A.Y(A.xlo));ctx.lineTo(A.X(A.xhi),A.Y(A.xhi));ctx.stroke();ctx.setLineDash([]);
+ ctx.globalAlpha=.5;ctx.fillStyle=colorOf(sid)||'#245e93';for(const p of cmpRows)ctx.fillRect(A.X(p.r)-1.7,A.Y(p.s)-1.7,3.4,3.4);ctx.globalAlpha=1;
+ if(c){ctx.strokeStyle='#b0413e';ctx.lineWidth=1.6;ctx.beginPath();ctx.moveTo(A.X(A.xlo),A.Y(c.icept+c.slope*A.xlo));ctx.lineTo(A.X(A.xhi),A.Y(c.icept+c.slope*A.xhi));ctx.stroke()}
+ const k1=el('span'),i1=el('i');i1.style.cssText='background:transparent;border-top:2px dashed #52606d;height:0';k1.append(i1,'Dashed = perfect agreement (1:1)');
+ const k2=el('span'),i2=el('i');i2.style.cssText='background:#b0413e;height:3px';k2.append(i2,c?'Red = best fit: sensor ≈ '+c.slope.toFixed(2)+' × reference '+(c.icept>=0?'+ ':'− ')+Math.abs(c.icept).toFixed(1):'');
+ $('ckey').replaceChildren(k1,k2,el('span',off>0?'Points above the dashed line: the sensor reads higher.':'Points below the dashed line: the sensor reads lower.'));
+}
+function colocation(){
+ colocRows=[];const pol=pollutant(field||'PM2.5');
+ const ids=[...byId.keys()],refs=ids.filter(isRef);
+ for(const sid of ids.filter(id=>!isRef(id))){
+  const sk=bestField(sid,pol,field);if(!sk)continue;const S=series(sid,sk);
+  for(const rid of refs){
+   const rk=bestField(rid,pol,null);if(!rk)continue;const R=series(rid,rk),m=[];
+   for(const [t,s] of S){const r=R.get(t);if(r&&dist(s.lat,s.lon,r.lat,r.lon)<=COLOC_M)m.push({t,s:s.v,r:r.v})}
+   if(m.length<24)continue;
+   const c=corr(m.map(p=>p.r),m.map(p=>p.s));
+   colocRows.push({id:sid,ref:rid,n:m.length,first:m[0].t,last:m.at(-1).t,sm:c?c.my:null,rm:c?c.mx:null,off:m.reduce((a,p)=>a+p.s-p.r,0)/m.length,r:c?c.r:null});
+  }
+ }
+ colocRows.sort((a,b)=>a.ref.localeCompare(b.ref)||b.off-a.off);
+ $('coloc').replaceChildren(...colocRows.map(x=>{const tr=el('tr');tr.append(el('td',label(x.id)),el('td',label(x.ref)),el('td',dateFmt.format(x.first)+' – '+dateFmt.format(x.last)),el('td',x.n.toLocaleString()),el('td',fmt(x.sm)),el('td',fmt(x.rm)));const o=el('td',(x.off>=0?'+':'')+x.off.toFixed(1));o.className=x.off>=0?'pos':'neg';tr.append(o,el('td',fmt(x.r,2)));tr.style.cursor='pointer';tr.title='Show this pair above';tr.onclick=()=>{$('cs').value=x.id;$('cr').value=x.ref;$('ccol').checked=true;compare()};return tr}));
+ $('colocnote').textContent=colocRows.length?pol+' in '+shortUnit(field)+'. Offsets are averages over the side-by-side hours, at least 24 needed. Click a row to see it in the chart. Typical offsets of a few µg/m³ matter: the AQI "Good" band ends at 9.0 µg/m³.':'No community sensor was within '+COLOC_M+' m of a reference monitor that reports '+pol+' for 24 hours or more.';
+}
+for(const id of ['cs','cr','ccol'])$(id).onchange=compare;
+$('cmppng').onclick=()=>savePNG($('cmp'),label($('cs').value)+' vs '+label($('cr').value),$('cnote').textContent,[],'sensor-vs-reference.png');
+$('cmpcsv').onclick=()=>saveCSV([['Boston time','Sensor '+$('cs').value,'Reference '+$('cr').value,'Difference (sensor − ref)','Distance apart (m)'],...cmpRows.map(p=>[bostonISO(p.t),p.s,p.r,(p.s-p.r).toFixed(3),Number.isFinite(p.d)?Math.round(p.d):''])],'sensor-vs-reference.csv');
+$('coloccsv').onclick=()=>saveCSV([['Community sensor','Sensor name','Reference','Reference name','First matched hour (Boston)','Last matched hour (Boston)','Matched hours','Sensor mean','Reference mean','Offset (sensor − ref)','r'],...colocRows.map(x=>[x.id,names[x.id]||'',x.ref,names[x.ref]||'',bostonISO(x.first),bostonISO(x.last),x.n,fmt(x.sm,2),fmt(x.rm,2),x.off.toFixed(2),fmt(x.r,3)])],'colocation-offsets.csv');
+
+// ---- Raw vs calibrated ----
+let rcRows=[],rcPts=[];
+function rcFields(){const p=$('rp').value;const cal=headers.find(k=>CONC.test(k)&&pollutant(k)===p&&/Calibrated/.test(k)&&counterpart(k));return cal?[counterpart(cal),cal]:[null,null]}
+function fillRawcal(){
+ const [rk,ck]=rcFields(),prev=$('rs').value;
+ const ids=rk?[...byId.keys()].filter(id=>measures(id,rk)&&measures(id,ck)).sort((a,b)=>label(a).localeCompare(label(b))):[];
+ $('rs').replaceChildren(...ids.map(id=>new Option(label(id),id)));if(ids.includes(prev))$('rs').value=prev;
+}
+function rawcal(){
+ const [rk,ck]=rcFields(),th=rcThreshold();rcRows=[];
+ const {ctx,w,h}=canvasCtx($('rc'),225);
+ if(!rk){ctx.fillStyle='#52675a';ctx.fillText('These files have no pollutant with both raw and calibrated values.',30,100);$('rtable').replaceChildren();$('rkey').replaceChildren();return}
+ for(const o of $('rs').options){const id=o.value,R=series(id,rk),C=series(id,ck);let n=0,sr=0,sc=0,bad=0;for(const [t,c] of C){const r=R.get(t);if(!r)continue;n++;sr+=r.v;sc+=c.v;if(disagree(r.v,c.v,th))bad++}if(n)rcRows.push([label(id),n,sr/n,sc/n,(sc-sr)/n,bad,100*bad/n])}
+ $('rtable').replaceChildren(...rcRows.map(r=>{const tr=el('tr');tr.append(el('td',r[0]),el('td',r[1].toLocaleString()),el('td',fmt(r[2])),el('td',fmt(r[3])),el('td',(r[4]>=0?'+':'')+fmt(r[4])),el('td',r[5].toLocaleString()),el('td',r[6].toFixed(1)+'%'));return tr}));
+ const id=$('rs').value;if(!id)return;const R=series(id,rk),C=series(id,ck);
+ const ts=[...new Set([...R.keys(),...C.keys()])].sort((a,b)=>a-b);
+ rcPts=ts.map(t=>{const r=R.get(t)?.v??null,c=C.get(t)?.v??null;return {t,r,c,bad:r!==null&&c!==null&&disagree(r,c,th)}});
+ const vals=rcPts.flatMap(p=>[p.r,p.c]).filter(v=>v!==null);
+ const A=axes(ctx,w,h,ts[0],ts.at(-1),Math.min(0,...vals),Math.max(...vals),{xfmt:v=>shortDate.format(v),left:40,timeX:true});
+ for(const [key,color] of [['r','#aa582b'],['c','#245e93']]){ctx.strokeStyle=color;ctx.lineWidth=1.4;ctx.beginPath();let prev=null;for(const p of rcPts){if(p[key]===null){prev=null;continue}const x=A.X(p.t),y=A.Y(p[key]);if(prev===null||p.t-prev>hour*1.5)ctx.moveTo(x,y);else ctx.lineTo(x,y);prev=p.t}ctx.stroke()}
+ ctx.fillStyle='#d62728';for(const p of rcPts)if(p.bad){ctx.beginPath();ctx.arc(A.X(p.t),A.Y(p.c),2.6,0,7);ctx.fill()}
+ const nb=rcPts.filter(p=>p.bad).length;
+ $('rkey').replaceChildren(...[['Raw','#aa582b'],['Calibrated','#245e93']].map(([n,c])=>{const s=el('span'),i=el('i');i.style.cssText='height:3px;background:'+c;s.append(i,n);return s}),(()=>{const s=el('span'),i=el('i');i.style.cssText='border-radius:50%;background:#d62728;width:8px;height:8px';s.append(i,nb.toLocaleString()+' hours disagree');return s})(),el('span',label(id)+' · '+shortUnit(ck)));
+}
+$('rp').onchange=()=>{fillRawcal();rawcal()};$('rs').onchange=rawcal;
+for(const id of ['rpct','rmin'])$(id).onchange=()=>{if(counterpart(field))analyze();else rawcal()};
+$('rcpng').onclick=()=>savePNG($('rc'),'Raw vs calibrated '+$('rp').value+' · '+label($('rs').value),'Red dots: differ by more than '+$('rpct').value+'% and '+$('rmin').value+' units',[['Raw','#aa582b'],['Calibrated','#245e93']],'raw-vs-calibrated.png');
+$('rccsv').onclick=()=>saveCSV([['Sensor','Hours with both','Mean raw','Mean calibrated','Mean difference (cal − raw)','Hours that disagree','Share %'],...rcRows.map(r=>[r[0],r[1],fmt(r[2],2),fmt(r[3],2),fmt(r[4],2),r[5],r[6].toFixed(1)])],'raw-vs-calibrated.csv');
+
+// ---- Sensor names ----
+function nameRows(){
+ $('namerows').replaceChildren(...[...byId.keys()].sort().map(id=>{const tr=el('tr'),inp=el('input');inp.value=names[id]||'';inp.dataset.id=id;inp.placeholder='e.g. Columbus Ave & Melnea Cass';inp.setAttribute('aria-label','Name for '+id);const td=el('td');td.append(inp);tr.append(el('td',id),el('td',typeText(id)),td);return tr}));
+}
+function applyNames(map){names=map;try{localStorage.setItem('baw-names',JSON.stringify(names))}catch(e){}fillCompare();fillRawcal();analyze()}
+$('names').onclick=()=>{nameRows();$('namestatus').textContent='';$('namesdlg').showModal()};
+$('nameapply').onclick=()=>{const m={};for(const i of $('namerows').querySelectorAll('input'))if(i.value.trim())m[i.dataset.id]=i.value.trim();applyNames(m);$('namesdlg').close()};
+$('nameclear').onclick=()=>{for(const i of $('namerows').querySelectorAll('input'))i.value=''};
+$('namesave').onclick=()=>{const rows=[...$('namerows').querySelectorAll('input')].map(i=>[i.dataset.id,i.value.trim(),typeText(i.dataset.id)]);saveCSV([['Datasource ID','Name','Type'],...rows],'sensor-names.csv')};
+$('nameload').onclick=()=>$('namefile').click();
+$('namefile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const [head,...body]=parseCSV(await f.text());const norm=s=>s.toLowerCase().replace(/[^a-z]/g,'');const ic=head.findIndex(h=>['datasourceid','id','sensorid'].includes(norm(h))),nc=head.findIndex(h=>['name','sitename','location'].includes(norm(h)));if(ic<0||nc<0)throw Error('The names file needs a "Datasource ID" column and a "Name" column.');let n=0;for(const a of body){const id=a[ic]?.trim(),nm=a[nc]?.trim();const inp=[...$('namerows').querySelectorAll('input')].find(i=>i.dataset.id===id);if(inp&&nm){inp.value=nm;n++}}$('namestatus').textContent=n+' name'+(n===1?'':'s')+' filled in from '+f.name+'. Click Save names to use them.'}catch(err){$('namestatus').textContent=err.message}finally{e.target.value=''}};
+
+// ---- Steps, tabs ----
+let step=1;
+function setStep(n){step=Math.max(step,n);for(const li of document.querySelectorAll('#steps li')){const s=+li.dataset.step;li.classList.toggle('current',s===step);li.classList.toggle('done',s<step)}}
+const TABS=['chart','calendar','pattern','scatter','compare','rawcal','summary','quality'];
+let currentTab='chart';
+function redrawVisible(){if(!groups.length)return;if(currentTab==='chart')draw();if(currentTab==='pattern')drawHourly();if(currentTab==='scatter')scatter();if(currentTab==='compare'){colocation();compare()}if(currentTab==='rawcal')rawcal()}
 function showTab(name,push){
- if(!TABS.includes(name))name='chart';
+ if(!TABS.includes(name))name='chart';currentTab=name;
  for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-selected',String(b.dataset.tab===name));
  for(const p of document.querySelectorAll('[data-panel]'))p.hidden=p.dataset.panel!==name;
  if(push){try{history.replaceState(null,'','#'+name)}catch(e){}}
- if(groups.length){if(name==='chart')draw();if(name==='pattern')drawHourly()}
+ if(name==='quality')setStep(3);else if(push)setStep(2);
+ redrawVisible();
 }
 for(const b of document.querySelectorAll('.tabs button'))b.onclick=()=>showTab(b.dataset.tab,true);
-document.querySelector('.tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const cur=TABS.indexOf(document.querySelector('.tabs [aria-selected="true"]').dataset.tab);const nxt=TABS[(cur+(e.key==='ArrowRight'?1:TABS.length-1))%TABS.length];showTab(nxt,true);document.querySelector('[data-tab="'+nxt+'"]').focus()});
+document.querySelector('.tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const cur=TABS.indexOf(currentTab);const nxt=TABS[(cur+(e.key==='ArrowRight'?1:TABS.length-1))%TABS.length];showTab(nxt,true);document.querySelector('[data-tab="'+nxt+'"]').focus()});
 window.addEventListener('hashchange',()=>showTab(location.hash.slice(1),false));
+document.querySelector('.exports').addEventListener('toggle',e=>{if(e.target.open)setStep(3)});
 function context(){
- $('ctx').textContent=selected.size+' of '+groups.length+' sensors selected (change on the Time series tab)';
+ $('ctx').textContent=selected.size+' of '+groups.length+' sensors ticked (change on the Time series tab)';
  $('qbadge').textContent=flags.length?flags.length.toLocaleString():'';
 }
 
-install(["Datasource ID,Time [UTC+00:00],PM1 1-Hour Mean Mass Concentration Calibrated [ug/m3],PM1 1-Hour Mean Mass Concentration Raw [ug/m3],PM2.5 1-Hour Mean Mass Concentration Calibrated [ug/m3],PM2.5 1-Hour Mean Mass Concentration Raw [ug/m3],PM10 1-Hour Mean Mass Concentration Calibrated [ug/m3],PM10 1-Hour Mean Mass Concentration Raw [ug/m3],NO2 1-Hour Mean Concentration Calibrated [ppb],NO2 1-Hour Mean Concentration Raw [ppb],O3 1-Hour Mean Concentration Raw [ppb],Rel. Humidity Ambient 1-Hour Mean [%]\nDGNXV7518,2024-05-31T03:00:00.000Z,,7.21,7.33,12.8,,17.18,17.84,29.47,,\nDJDVA6572,2024-05-31T03:00:00.000Z,,7.05,7.98,12.81,,19.14,19.01,23.14,,\nDCEUQ7614,2024-05-31T03:00:00.000Z,,8.82,10.24,15.38,,19.93,15.43,23.09,,\nDGNXV7518,2024-05-31T02:00:00.000Z,,8.13,8.31,14.34,,19.62,22.35,35.26,,\nDJDVA6572,2024-05-31T02:00:00.000Z,,7.03,8.49,12.36,,19.29,23.66,25.99,,\nDCEUQ7614,2024-05-31T02:00:00.000Z,,9.15,11.14,15.39,,20.18,19.32,26.55,,\nDGNXV7518,2024-05-31T01:00:00.000Z,,6.34,7.78,10.53,,14.72,21.49,33.71,,\nDJDVA6572,2024-05-31T01:00:00.000Z,,5.5,6.81,9.5,,14.05,25.51,25.33,,\nDCEUQ7614,2024-05-31T01:00:00.000Z,,6.98,10.46,12.31,,17.94,24.55,29.11,,\nDGNXV7518,2024-05-31T00:00:00.000Z,,4.1,6.41,6.75,,10.1,15.7,25.19,,\nDCEUQ7614,2024-05-31T00:00:00.000Z,,4.76,8.14,7.62,,9.95,19.26,22.87,,\nDJDVA6572,2024-05-31T00:00:00.000Z,,4.12,5.71,6.99,,10.37,18.85,18.6,,\nDGNXV7518,2024-05-30T23:00:00.000Z,,4.22,6.14,6.5,,9,8.66,14.1,,\nDCEUQ7614,2024-05-30T23:00:00.000Z,,4.63,8.07,7.34,,9.75,12.7,16.44,,\nDJDVA6572,2024-05-30T23:00:00.000Z,,4.29,6.1,7.12,,10.63,13.3,11.79,,\nDGNXV7518,2024-05-30T22:00:00.000Z,,2.97,5.4,4.6,,7.1,3.79,5.54,,\nDJDVA6572,2024-05-30T22:00:00.000Z,,2.88,5.03,4.99,,8.33,5.38,3.17,,\nDCEUQ7614,2024-05-30T22:00:00.000Z,,3.69,7.56,5.9,,8.04,11.31,12.94,,\nDGNXV7518,2024-05-30T21:00:00.000Z,,2.2,4.83,3.49,,5.95,0.24,-3.8,,\nDJDVA6572,2024-05-30T21:00:00.000Z,,2.96,5.54,4.62,,8.08,2.43,-3.14,,\nDCEUQ7614,2024-05-30T21:00:00.000Z,,2.24,6.04,3.78,,5.53,2.59,2.79,,\nDGNXV7518,2024-05-30T20:00:00.000Z,,3.12,5.29,4.84,,7.26,1.22,-0.3,,\nDJDVA6572,2024-05-30T20:00:00.000Z,,3.01,4.85,4.91,,7.92,2.23,-0.15,,\nDCEUQ7614,2024-05-30T20:00:00.000Z,,2.74,6.28,4.53,,6.35,6.23,6.73,,\nDGNXV7518,2024-05-30T19:00:00.000Z,,4.27,6.26,6.76,,9.73,5.72,8.85,,\nDJDVA6572,2024-05-30T19:00:00.000Z,,4.3,6.02,7.03,,11,6.39,6.98,,\nDCEUQ7614,2024-05-30T19:00:00.000Z,,3.19,6.77,5.23,,7.33,5.29,9.11,,\nDGNXV7518,2024-05-30T18:00:00.000Z,,4.58,6.46,7.22,,10.19,8.01,14.11,,\nDCEUQ7614,2024-05-30T18:00:00.000Z,,4.22,7.57,6.99,,9.8,6.88,12.59,,\nDJDVA6572,2024-05-30T18:00:00.000Z,,4.17,5.83,7.44,,11.81,9.61,11.26,,\nDGNXV7518,2024-05-30T17:00:00.000Z,,5.24,6.65,8.38,,11.28,8.25,13.99,,\nDCEUQ7614,2024-05-30T17:00:00.000Z,,3.75,7.14,6.59,,9.35,6.28,11.84,,\nDJDVA6572,2024-05-30T17:00:00.000Z,,4.74,6.37,7.91,,12.18,9.36,11.38,,\nDGNXV7518,2024-05-30T16:00:00.000Z,,5.37,7,8.44,,11.79,11.92,16.49,,\nDJDVA6572,2024-05-30T16:00:00.000Z,,4.49,5.72,7.89,,11.9,9.76,11.47,,\nDCEUQ7614,2024-05-30T16:00:00.000Z,,3.67,7.28,6.29,,9.08,6.64,12.16,,\nDGNXV7518,2024-05-30T15:00:00.000Z,,5.17,7.13,8.24,,11.96,8.41,13.98,,\nDJDVA6572,2024-05-30T15:00:00.000Z,,5.46,7.56,8.97,,13.83,10.51,12.91,,\nDCEUQ7614,2024-05-30T15:00:00.000Z,,4.12,7.73,6.53,,9.53,6.4,12.04,,\nDGNXV7518,2024-05-30T14:00:00.000Z,,5.38,7.19,8.45,,12.2,8.06,18.06,,\nDJDVA6572,2024-05-30T14:00:00.000Z,,4.53,6.6,7.42,,12.76,8.04,13.66,,\nDCEUQ7614,2024-05-30T14:00:00.000Z,,4.15,7.63,7.01,,10.38,6.98,14.83,,\nDGNXV7518,2024-05-30T13:00:00.000Z,,4.6,7.12,7.21,,11.71,11.05,21.04,,\nDJDVA6572,2024-05-30T13:00:00.000Z,,3.68,5.82,6.55,,11.38,11.8,16.51,,\nDCEUQ7614,2024-05-30T13:00:00.000Z,,3.37,7.14,5.68,,8.83,5.77,14.66,,\nDGNXV7518,2024-05-30T12:00:00.000Z,,4.69,6.73,7.69,,11.5,12.07,21.93,,\nDCEUQ7614,2024-05-30T12:00:00.000Z,,4.55,8.2,7.37,,10.66,7.03,15.54,,\nDJDVA6572,2024-05-30T12:00:00.000Z,,5.05,7.03,8.74,,14.03,15.8,19,,\nDGNXV7518,2024-05-30T11:00:00.000Z,,6.03,8.2,9.77,,14.44,15.4,23.94,,\nDCEUQ7614,2024-05-30T11:00:00.000Z,,5.47,9.3,8.6,,12.21,11.24,17.87,,\nDJDVA6572,2024-05-30T11:00:00.000Z,,5.42,7.48,8.98,,14.41,17.36,19.44,,\nDGNXV7518,2024-05-30T10:00:00.000Z,,5.49,7.64,8.32,,11.56,10.87,18.32,,\nDJDVA6572,2024-05-30T10:00:00.000Z,,5.44,7.43,8.75,,13.55,15.04,17.01,,\nDCEUQ7614,2024-05-30T10:00:00.000Z,,5.23,8.82,8.4,,11.69,10.53,16.45,,\nDGNXV7518,2024-05-30T09:00:00.000Z,,5.07,7.74,7.5,,11.01,13.56,22.89,,\nDJDVA6572,2024-05-30T09:00:00.000Z,,4.52,7.56,6.7,,11.35,15.79,18.97,,\nDCEUQ7614,2024-05-30T09:00:00.000Z,,5.11,9.31,7.19,,9.92,11.71,18.96,,\nDGNXV7518,2024-05-30T08:00:00.000Z,,4.86,9.07,7.01,,12.25,15.52,24.63,,\nDJDVA6572,2024-05-30T08:00:00.000Z,,4.27,7.56,6.56,,11.78,14.79,17.72,,\nDCEUQ7614,2024-05-30T08:00:00.000Z,,4.68,9.38,6.44,,9.27,5.96,14.96,,\nDGNXV7518,2024-05-30T07:00:00.000Z,,5.04,8.46,7.09,,11,11.87,21.42,,\nDJDVA6572,2024-05-30T07:00:00.000Z,,4.1,6.83,6.53,,10.57,11.94,15.93,,\nDCEUQ7614,2024-05-30T07:00:00.000Z,,4.35,8.53,6.17,,8.32,8.13,16.33,,\nDGNXV7518,2024-05-30T06:00:00.000Z,,4.78,7.94,6.6,,9.9,12.96,23.33,,\nDCEUQ7614,2024-05-30T06:00:00.000Z,,4.55,8.6,6.5,,8.52,6.1,15.54,,\nDJDVA6572,2024-05-30T06:00:00.000Z,,4.16,6.95,6.02,,9.71,13.2,17.58,,\nDGNXV7518,2024-05-30T05:00:00.000Z,,4.97,8.56,6.55,,10.08,13.37,24.5,,\nDCEUQ7614,2024-05-30T05:00:00.000Z,,5.1,9.42,7.18,,9.48,9.8,19.01,,\nDJDVA6572,2024-05-30T05:00:00.000Z,,4.34,7.25,6.37,,10.22,16.08,20.02,,\nDGNXV7518,2024-05-30T04:00:00.000Z,,4.86,8.22,6.54,,9.41,17.37,28.5,,\nDJDVA6572,2024-05-30T04:00:00.000Z,,4.45,7.46,6.3,,9.97,21.49,23.87,,\nDCEUQ7614,2024-05-30T04:00:00.000Z,,4.66,9.07,6.22,,8.27,14.52,22.95,,\nDGNXV7518,2024-05-30T03:00:00.000Z,,3.78,7.71,4.82,,7.78,20.66,31.43,,\nDJDVA6572,2024-05-30T03:00:00.000Z,,3.87,7.28,5.33,,8.87,26.42,26.39,,\nDCEUQ7614,2024-05-30T03:00:00.000Z,,4.31,9.11,5.7,,8.08,17.9,24.34,,\nDGNXV7518,2024-05-30T02:00:00.000Z,,4.35,8.29,5.66,,8.38,31.79,40.78,,\nDJDVA6572,2024-05-30T02:00:00.000Z,,4.8,8.02,6.75,,10.09,36.53,32.27,,\nDCEUQ7614,2024-05-30T02:00:00.000Z,,5.49,10.52,7.12,,9.08,30.68,32.24,,\nDGNXV7518,2024-05-30T01:00:00.000Z,,3.87,8.1,5.01,,7.51,42.97,52.23,,\nDJDVA6572,2024-05-30T01:00:00.000Z,,4.41,8.15,6.33,,9.84,43.08,37.65,,\nDCEUQ7614,2024-05-30T01:00:00.000Z,,4.98,10.11,6.76,,8.71,34.25,36.88,,\nDGNXV7518,2024-05-30T00:00:00.000Z,,2.58,7.1,3.53,,6.01,29.57,39.5,,\nDCEUQ7614,2024-05-30T00:00:00.000Z,,3.52,9.2,4.64,,6.49,22.94,29.08,,\nDJDVA6572,2024-05-30T00:00:00.000Z,,2.85,6.83,4.05,,6.88,31.95,28.52,,\nDGNXV7518,2024-05-29T23:00:00.000Z,,1.53,6.56,2.6,,5.69,14.86,24.31,,\nDCEUQ7614,2024-05-29T23:00:00.000Z,,2.17,7.95,3.02,,4.7,16.41,23.13,,\nDJDVA6572,2024-05-29T23:00:00.000Z,,2,6.44,2.78,,5.85,19.96,18.29,,\nDGNXV7518,2024-05-29T22:00:00.000Z,,1.37,6.39,2.1,,4.76,11.47,20.81,,\nDJDVA6572,2024-05-29T22:00:00.000Z,,1.67,5.95,2.68,,5.32,17.99,16.31,,\nDCEUQ7614,2024-05-29T22:00:00.000Z,,1.63,7.87,2.33,,3.86,14.09,20.32,,\nDGNXV7518,2024-05-29T21:00:00.000Z,,1.63,6.67,2.47,,4.67,4.69,3.23,,\nDJDVA6572,2024-05-29T21:00:00.000Z,,1.51,5.85,2.36,,4.67,14.28,8.75,,\nDCEUQ7614,2024-05-29T21:00:00.000Z,,1.97,8.01,2.78,,4.2,5.26,8.05,,\nDGNXV7518,2024-05-29T20:00:00.000Z,,1.53,6.52,2.36,,4.5,2.1,-2.03,,\nDJDVA6572,2024-05-29T20:00:00.000Z,,1.67,6,2.5,,4.89,8.07,3.37,,\nDCEUQ7614,2024-05-29T20:00:00.000Z,,2.37,8.62,3.26,,4.63,3.54,7.11,,\nDGNXV7518,2024-05-29T19:00:00.000Z,,1.27,6.03,2.13,,4.25,0.23,-1.63,,\nDJDVA6572,2024-05-29T19:00:00.000Z,,2.21,7.09,3.23,,5.94,4.96,1.38,,\nDCEUQ7614,2024-05-29T19:00:00.000Z,,2.6,8.54,3.94,,5.75,1.26,4.69,,\nDGNXV7518,2024-05-29T18:00:00.000Z,,0.97,5.94,1.56,,3.6,0,-9.66,,\nDJDVA6572,2024-05-29T18:00:00.000Z,,1.59,5.93,2.43,,4.6,4.21,0.52,,\nDCEUQ7614,2024-05-29T18:00:00.000Z,,1.49,7.77,2.03,,3.31,0.12,1,,\nDGNXV7518,2024-05-29T17:00:00.000Z,,1.47,6.02,2.36,,4.49,0.37,-1.21,,\nDJDVA6572,2024-05-29T17:00:00.000Z,,1.41,5.31,2.1,,4.28,9.23,6.01,,\nDCEUQ7614,2024-05-29T17:00:00.000Z,,1.25,7.38,1.88,,3.14,0.31,2.56,,\nDGNXV7518,2024-05-29T16:00:00.000Z,,0.89,5.54,1.57,,3.55,0.7,-1.93,,\nDJDVA6572,2024-05-29T16:00:00.000Z,,1.47,5.61,2.33,,4.84,6.74,4.77,,\nDCEUQ7614,2024-05-29T16:00:00.000Z,,1.6,7.42,2.24,,3.36,1.5,4.95,,\nDGNXV7518,2024-05-29T15:00:00.000Z,,0.7,5.53,1.29,,3.22,0,-10.67,,\nDCEUQ7614,2024-05-29T15:00:00.000Z,,1.27,7.02,1.87,,3.14,0.13,1.99,,\nDJDVA6572,2024-05-29T15:00:00.000Z,,1.12,5.37,1.87,,4.05,4.23,-0.52,,\nDGNXV7518,2024-05-29T14:00:00.000Z,,0.71,5.44,1.23,,3.19,0,-21.87,,\nDJDVA6572,2024-05-29T14:00:00.000Z,,1.42,6.01,2.18,,4.45,3.26,-4.89,,\nDCEUQ7614,2024-05-29T14:00:00.000Z,,1.58,7.37,2.41,,3.77,0.28,0.77,,\nDGNXV7518,2024-05-29T13:00:00.000Z,,0.2,4.04,0.45,,2.2,0,-18.39,,\nDJDVA6572,2024-05-29T13:00:00.000Z,,0.82,5.53,2,,6.72,1.91,-9.68,,\nDCEUQ7614,2024-05-29T13:00:00.000Z,,0.5,5.69,0.96,,2.21,0.01,0.84,,\nDGNXV7518,2024-05-29T12:00:00.000Z,,0.72,4.25,1.21,,3.14,1.82,-0.99,,\nDCEUQ7614,2024-05-29T12:00:00.000Z,,1.45,6.82,2.19,,3.87,0.3,0.61,,\nDJDVA6572,2024-05-29T12:00:00.000Z,,0.86,4.52,1.67,,4.12,0.28,-10.17,,\nDGNXV7518,2024-05-29T11:00:00.000Z,,1.67,5.06,2.23,,4.35,5.74,8.71,,\nDCEUQ7614,2024-05-29T11:00:00.000Z,,2.55,7.66,3.53,,5.2,2.67,5.08,,\nDJDVA6572,2024-05-29T11:00:00.000Z,,1.82,5.3,2.52,,4.95,4.08,-2.31,,\nDGNXV7518,2024-05-29T10:00:00.000Z,,2.76,5.89,3.64,,5.95,10.3,17.75,,\nDJDVA6572,2024-05-29T10:00:00.000Z,,2.69,5.7,3.65,,6.28,11.35,10.82,,\nDCEUQ7614,2024-05-29T10:00:00.000Z,,2.95,7.53,3.79,,5.35,5.79,10.5,,\nDGNXV7518,2024-05-29T09:00:00.000Z,,2.97,6.31,3.78,,6.11,13.04,23.1,,\nDJDVA6572,2024-05-29T09:00:00.000Z,,2.73,5.55,3.92,,6.63,13.71,17.33,,\nDCEUQ7614,2024-05-29T09:00:00.000Z,,3.41,7.87,4.5,,6.18,8.86,16.72,,\nDGNXV7518,2024-05-29T08:00:00.000Z,,2.66,6.16,3.3,,5.54,10.99,21.51,,\nDJDVA6572,2024-05-29T08:00:00.000Z,,2.53,5.37,3.29,,5.84,13.18,16.88,,\nDCEUQ7614,2024-05-29T08:00:00.000Z,,3.3,7.84,4.18,,5.85,10.38,17.58,,\nDGNXV7518,2024-05-29T07:00:00.000Z,,2.26,5.7,2.86,,4.86,11.83,22.28,,\nDJDVA6572,2024-05-29T07:00:00.000Z,,2.34,4.98,3.3,,5.38,12.33,16.29,,\nDCEUQ7614,2024-05-29T07:00:00.000Z,,3.04,7.67,3.68,,5.22,8.36,16.08,,\nDGNXV7518,2024-05-29T06:00:00.000Z,,1.95,5.47,2.48,,4.45,10.24,20.81,,\nDJDVA6572,2024-05-29T06:00:00.000Z,,1.96,4.89,2.69,,4.95,11.08,15.35,,\nDCEUQ7614,2024-05-29T06:00:00.000Z,,2.54,7.11,3.18,,4.38,7.16,15.67,,\nDGNXV7518,2024-05-29T05:00:00.000Z,,1.42,4.98,1.89,,3.72,9.75,20.7,,\nDJDVA6572,2024-05-29T05:00:00.000Z,,1.51,4.48,2.23,,4.44,11.92,16.26,,\nDCEUQ7614,2024-05-29T05:00:00.000Z,,1.97,6.6,2.58,,3.85,7.22,16.35,,\nDGNXV7518,2024-05-29T04:00:00.000Z,,0.5,4.23,1.05,,2.94,8.45,18.65,,\nDJDVA6572,2024-05-29T04:00:00.000Z,,0.85,3.95,1.35,,3.26,12.69,15.19,,\nDCEUQ7614,2024-05-29T04:00:00.000Z,,1.42,6.22,1.91,,3.28,7.72,16.32,,\nDGNXV7518,2024-05-29T03:00:00.000Z,,0.33,3.99,0.5,,2.26,5.46,15.42,,\nDCEUQ7614,2024-05-29T03:00:00.000Z,,0.62,5.73,1.05,,2.54,4.83,13.91,,\nDJDVA6572,2024-05-29T03:00:00.000Z,,0.47,3.65,0.81,,2.75,10.88,12.71,,\nDGNXV7518,2024-05-29T02:00:00.000Z,,0.13,3.79,0.23,,1.95,6.88,17.56,,\nDJDVA6572,2024-05-29T02:00:00.000Z,,0.27,3.76,0.58,,3.05,12.7,14.17,,\nDCEUQ7614,2024-05-29T02:00:00.000Z,,0.74,5.71,1.12,,2.38,4.75,14.63,,\nDGNXV7518,2024-05-29T01:00:00.000Z,,0.02,3.62,0.07,,1.67,5.8,15.63,,\nDJDVA6572,2024-05-29T01:00:00.000Z,,0.3,3.73,0.72,,2.7,16.41,14.78,,\nDCEUQ7614,2024-05-29T01:00:00.000Z,,0.35,5.68,0.73,,2.08,9.09,16.62,,\nDGNXV7518,2024-05-29T00:00:00.000Z,,0.18,4.48,0.52,,2.5,2.96,11.21,,\nDCEUQ7614,2024-05-29T00:00:00.000Z,,1,6.7,1.67,,3.49,4.44,12.07,,\nDJDVA6572,2024-05-29T00:00:00.000Z,,0.4,4.17,0.88,,2.92,12.33,9.81,,\nDGNXV7518,2024-05-28T23:00:00.000Z,,1.06,6.07,1.66,,4.08,1.85,6.48,,\nDCEUQ7614,2024-05-28T23:00:00.000Z,,1.63,7.91,2.34,,3.83,5.25,10.99,,\nDJDVA6572,2024-05-28T23:00:00.000Z,,1.15,5.51,1.88,,4.23,10.26,6.19,,\nDGNXV7518,2024-05-28T22:00:00.000Z,,1.5,6.59,2.14,,4.53,0,-3.2,,\nDJDVA6572,2024-05-28T22:00:00.000Z,,1.56,6.24,2.25,,4.64,7.33,1.03,,\nDCEUQ7614,2024-05-28T22:00:00.000Z,,2.49,8.68,3.62,,5.05,2.85,7.22,,\nDGNXV7518,2024-05-28T21:00:00.000Z,,2.51,7.75,3.24,,5.37,0,-3.53,,\nDJDVA6572,2024-05-28T21:00:00.000Z,,2.52,7.27,3.31,,5.94,4.5,-0.6,,\nDCEUQ7614,2024-05-28T21:00:00.000Z,,2.95,9.43,3.83,,5.24,2.98,3.64,,\nDGNXV7518,2024-05-28T20:00:00.000Z,,4.6,9.91,5.94,,8.43,0,-1.4,,\nDJDVA6572,2024-05-28T20:00:00.000Z,,5.16,9.54,7.03,,9.93,17.43,8.49,,\nDCEUQ7614,2024-05-28T20:00:00.000Z,,5.03,11.06,6.72,,8.33,0.95,5.86,,\nDGNXV7518,2024-05-28T19:00:00.000Z,,5.33,10.49,6.83,,9.33,0,-8.87,,\nDJDVA6572,2024-05-28T19:00:00.000Z,,5.06,9.2,7.19,,10.01,16.78,5.37,,\nDCEUQ7614,2024-05-28T19:00:00.000Z,,5.76,11.7,7.75,,9.6,1.73,1.13,,\nDGNXV7518,2024-05-28T18:00:00.000Z,,5.57,10.67,7.55,,10.42,0.53,-10.19,,\nDJDVA6572,2024-05-28T18:00:00.000Z,,5.54,9.66,8.09,,11.43,22.83,6.95,,\nDCEUQ7614,2024-05-28T18:00:00.000Z,,6.5,12.62,8.72,,10.7,1.69,-0.5,,\nDGNXV7518,2024-05-28T17:00:00.000Z,,6.43,11.07,8.44,,11.07,0.2,-11.34,,\nDJDVA6572,2024-05-28T17:00:00.000Z,,6.69,10.65,9.87,,13.99,14.86,-0.01,,\nDCEUQ7614,2024-05-28T17:00:00.000Z,,7.25,12.6,9.92,,11.69,1.21,-1.2,,\nDGNXV7518,2024-05-28T16:00:00.000Z,,8.4,12.33,11.38,,13.9,0,-9.32,,\nDJDVA6572,2024-05-28T16:00:00.000Z,,8.04,11.43,11.47,,15.43,11.67,-1.71,,\nDCEUQ7614,2024-05-28T16:00:00.000Z,,9.21,14.02,12.48,,14.25,2.07,2.27,,\nDGNXV7518,2024-05-28T15:00:00.000Z,,8.76,12.51,11.67,,14.53,0,-8.34,,\nDCEUQ7614,2024-05-28T15:00:00.000Z,,9.24,14.05,12.68,,14.77,3.35,3.53,,\nDJDVA6572,2024-05-28T15:00:00.000Z,,8.76,10.92,12.69,,15.61,5.27,-3.68,,\nDGNXV7518,2024-05-28T14:00:00.000Z,,8.53,12.38,11.49,,14.29,0,-9.63,,\nDJDVA6572,2024-05-28T14:00:00.000Z,,8.96,11.28,12.69,,16.31,4.79,-2.4,,\nDCEUQ7614,2024-05-28T14:00:00.000Z,,9.58,14.1,13.24,,15.58,5.17,3.46,,\nDGNXV7518,2024-05-28T13:00:00.000Z,,7.99,11.42,11.02,,13.87,0.24,-2.4,,\nDJDVA6572,2024-05-28T13:00:00.000Z,,9.09,11.2,13.24,,16.89,8.7,2.88,,\nDCEUQ7614,2024-05-28T13:00:00.000Z,,8.52,12.38,12.08,,14.07,7.41,7.33,,\nDGNXV7518,2024-05-28T12:00:00.000Z,,9.05,11.53,12.9,,16.13,1.84,4.2,,\nDCEUQ7614,2024-05-28T12:00:00.000Z,,10.48,14.13,15.16,,17.75,10.95,12.47,,\nDJDVA6572,2024-05-28T12:00:00.000Z,,8.87,10.02,13.62,,18.22,8.19,5.85,,\nDGNXV7518,2024-05-28T11:00:00.000Z,,12.41,14.27,18.72,,25.06,9.36,15.01,,\nDCEUQ7614,2024-05-28T11:00:00.000Z,,13.07,14.96,20.7,,25.95,13.26,16.65,,\nDJDVA6572,2024-05-28T11:00:00.000Z,,12.35,12.39,19.61,,27.07,12.95,12.06,,\nDGNXV7518,2024-05-28T10:00:00.000Z,,13.18,14.41,20.36,,27.36,9.93,17.99,,\nDJDVA6572,2024-05-28T10:00:00.000Z,,12.96,13.6,20.94,,30.74,12.17,12.73,,\nDCEUQ7614,2024-05-28T10:00:00.000Z,,13.5,14.88,21.8,,27.89,10.44,16.43,,\nDGNXV7518,2024-05-28T09:00:00.000Z,,9.94,12.07,15.35,,21.55,9.32,18.59,,\nDJDVA6572,2024-05-28T09:00:00.000Z,,10.5,11.86,16.73,,25.16,4.39,9.17,,\nDCEUQ7614,2024-05-28T09:00:00.000Z,,10.52,12.83,17.5,,22.99,7.79,15.54,,\nDGNXV7518,2024-05-28T08:00:00.000Z,,5.58,8.08,8.22,,11.75,8.38,18.29,,\nDJDVA6572,2024-05-28T08:00:00.000Z,,5.93,7.67,9.13,,13.85,2.58,8.23,,\nDCEUQ7614,2024-05-28T08:00:00.000Z,,6.12,8.67,9.68,,12.4,6.01,14.5,,\nDGNXV7518,2024-05-28T07:00:00.000Z,,2.67,5.28,4.16,,6.66,7.3,17.44,,\nDJDVA6572,2024-05-28T07:00:00.000Z,,3.12,5.17,4.59,,7.58,1.43,6.66,,\nDCEUQ7614,2024-05-28T07:00:00.000Z,,3.35,6.67,5.06,,6.96,3.3,12.77,,\nDGNXV7518,2024-05-28T06:00:00.000Z,,1.59,4.25,2.52,,4.65,7.47,17.95,,\nDJDVA6572,2024-05-28T06:00:00.000Z,,2.61,4.92,3.7,,6.38,1.67,6.73,,\nDCEUQ7614,2024-05-28T06:00:00.000Z,,2.47,6.07,3.8,,5.5,2.11,12.11,,\nDGNXV7518,2024-05-28T05:00:00.000Z,,6.01,8.63,8.52,,12.05,7.14,18.39,,\nDJDVA6572,2024-05-28T05:00:00.000Z,,7.19,8.76,10.17,,14.05,3.95,9.34,,\nDCEUQ7614,2024-05-28T05:00:00.000Z,,6.23,9.16,9.02,,11.2,3.15,13.24,,\nDGNXV7518,2024-05-28T04:00:00.000Z,,5.46,7.99,7.8,,10.68,9.81,21.7,,\nDJDVA6572,2024-05-28T04:00:00.000Z,,6.44,8.22,9.13,,12.8,0.96,7.05,,\nDCEUQ7614,2024-05-28T04:00:00.000Z,,5.99,9.41,8.74,,11.16,3.91,14.45,,\nDGNXV7518,2024-05-28T03:00:00.000Z,,3.97,7.52,5.84,,9.68,13.6,26.51,,\nDCEUQ7614,2024-05-28T03:00:00.000Z,,4.53,8.38,6.43,,8.64,3.06,15.16,,\nDJDVA6572,2024-05-28T03:00:00.000Z,,4.91,7.97,6.91,,11.35,3.57,11.68,,\nDGNXV7518,2024-05-28T02:00:00.000Z,,6.65,10.61,9.44,,14.22,10.55,21.81,,\nDJDVA6572,2024-05-28T02:00:00.000Z,,8.37,12.15,11.79,,18.56,6.66,12.74,,\nDCEUQ7614,2024-05-28T02:00:00.000Z,,7.73,12.06,11.02,,14.61,3.74,14.46,,\nDGNXV7518,2024-05-28T01:00:00.000Z,,5.73,10.1,8.24,,12.95,10.66,22.38,,\nDJDVA6572,2024-05-28T01:00:00.000Z,,7.73,11.9,10.52,,16.43,7.54,12.98,,\nDCEUQ7614,2024-05-28T01:00:00.000Z,,6.62,10.88,9.58,,12.82,0.78,12.31,,\nDGNXV7518,2024-05-28T00:00:00.000Z,,6.35,10.43,9.14,,13.38,12.61,24.87,,\nDCEUQ7614,2024-05-28T00:00:00.000Z,,7.14,11.54,10.15,,13.28,4.54,15.89,,\nDJDVA6572,2024-05-28T00:00:00.000Z,,7.19,10.17,10.21,,14.92,5.13,11.56,,\nDGNXV7518,2024-05-27T23:00:00.000Z,,5.22,9.55,7.43,,11.53,13.17,25.13,,\nDCEUQ7614,2024-05-27T23:00:00.000Z,,6.34,11.48,8.69,,11.9,4.96,16.64,,\nDJDVA6572,2024-05-27T23:00:00.000Z,,6.29,9.63,8.58,,12.91,8.22,13.71,,\nDGNXV7518,2024-05-27T22:00:00.000Z,,4.27,9.28,5.88,,10.15,11.9,21.49,,\nDJDVA6572,2024-05-27T22:00:00.000Z,,5.74,9.84,7.65,,11.87,11.65,13.32,,\nDCEUQ7614,2024-05-27T22:00:00.000Z,,5.01,10.4,6.72,,9.1,5.48,15.06,,\nDGNXV7518,2024-05-27T21:00:00.000Z,,4.04,8.68,5.58,,8.72,5.54,12.66,,\nDJDVA6572,2024-05-27T21:00:00.000Z,,5.3,9.7,6.74,,10.53,8.12,7.93,,\nDCEUQ7614,2024-05-27T21:00:00.000Z,,5.01,10.1,6.83,,9.01,4.87,12.49,,\nDGNXV7518,2024-05-27T20:00:00.000Z,,3.84,8.58,5.18,,8.25,0.93,6.35,,\nDJDVA6572,2024-05-27T20:00:00.000Z,,4.93,9.12,6.58,,10.11,5.17,3.39,,\nDCEUQ7614,2024-05-27T20:00:00.000Z,,4.4,9.75,5.97,,8.23,2.39,8.02,,\nDGNXV7518,2024-05-27T19:00:00.000Z,,5.11,9.23,7.08,,9.66,2.3,4.16,,\nDJDVA6572,2024-05-27T19:00:00.000Z,,6.13,9.71,8.32,,12.2,7.16,3.42,,\nDCEUQ7614,2024-05-27T19:00:00.000Z,,5.66,10.45,7.89,,9.9,6.93,9.25,,\nDGNXV7518,2024-05-27T18:00:00.000Z,,8.76,11.88,12.99,,17.25,5.7,5.64,,\nDJDVA6572,2024-05-27T18:00:00.000Z,,10.8,12.13,16.22,,21.63,15.53,10.25,,\nDCEUQ7614,2024-05-27T18:00:00.000Z,,10.16,13.24,15.26,,18.47,14.37,14.29,,\nDGNXV7518,2024-05-27T17:00:00.000Z,,10.45,12.23,16.23,,21.67,11.14,15.27,,\nDJDVA6572,2024-05-27T17:00:00.000Z,,11.21,11.04,19.61,,28.6,14,12.5,,\nDCEUQ7614,2024-05-27T17:00:00.000Z,,10.99,12.34,19.52,,25.16,11.16,14.78,,\nDGNXV7518,2024-05-27T16:00:00.000Z,,8.6,10.43,14.89,,21.42,9.86,14.46,,\nDJDVA6572,2024-05-27T16:00:00.000Z,,9.42,9.66,17.1,,25.23,10.95,10.63,,\nDCEUQ7614,2024-05-27T16:00:00.000Z,,8.69,10.73,15.57,,20.61,9.62,14.14,,\nDGNXV7518,2024-05-27T15:00:00.000Z,,9.35,10.93,15.14,,20.87,9.29,12.03,,\nDCEUQ7614,2024-05-27T15:00:00.000Z,,10.17,11.9,17.24,,21.98,8.61,13.02,,\nDJDVA6572,2024-05-27T15:00:00.000Z,,10.42,10.69,18.33,,27.26,12.38,11.85,,\nDGNXV7518,2024-05-27T14:00:00.000Z,,7.32,8.76,11.58,,15.41,9.78,14.06,,\nDJDVA6572,2024-05-27T14:00:00.000Z,,8.38,9.61,14.44,,22.1,10.99,12,,\nDCEUQ7614,2024-05-27T14:00:00.000Z,,7.99,10.87,13.21,,17.75,9.04,13.77,,\nDGNXV7518,2024-05-27T13:00:00.000Z,,7.14,9.35,10.82,,15.4,13.94,18.71,,\nDJDVA6572,2024-05-27T13:00:00.000Z,,5.7,7.37,9.58,,14.48,12.95,13.96,,\nDCEUQ7614,2024-05-27T13:00:00.000Z,,6.97,10.05,11.22,,14.89,10.75,15.76,,\nDGNXV7518,2024-05-27T12:00:00.000Z,,8.31,10.24,11.91,,16.01,13.25,19.52,,\nDCEUQ7614,2024-05-27T12:00:00.000Z,,7.72,10.59,11.71,,14.91,9.28,15.6,,\nDJDVA6572,2024-05-27T12:00:00.000Z,,7.86,9.03,12.11,,17.25,12.25,14.21,,\nDGNXV7518,2024-05-27T11:00:00.000Z,,12.77,13.38,20.57,,27.76,15.73,22.6,,\nDCEUQ7614,2024-05-27T11:00:00.000Z,,10.91,12.44,19.24,,24.72,13.49,18.87,,\nDJDVA6572,2024-05-27T11:00:00.000Z,,11.5,11.58,20.28,,29.49,15.54,16.88,,\nDGNXV7518,2024-05-27T10:00:00.000Z,,16.11,15.48,24.12,,29.94,15.77,22.72,,\nDJDVA6572,2024-05-27T10:00:00.000Z,,15.92,12.89,26.48,,33.93,16.81,17.17,,\nDCEUQ7614,2024-05-27T10:00:00.000Z,,15.71,15.66,25.67,,30.87,13.02,18.34,,\nDGNXV7518,2024-05-27T09:00:00.000Z,,16.87,16.07,24.51,,28.63,13.07,22.15,,\nDJDVA6572,2024-05-27T09:00:00.000Z,,15.97,13.53,25.32,,31.19,11.3,14.47,,\nDCEUQ7614,2024-05-27T09:00:00.000Z,,16.55,16.41,25.46,,29.26,6,13.97,,\nDGNXV7518,2024-05-27T08:00:00.000Z,,22.47,23.86,34.45,,45.93,11.05,21.73,,\nDJDVA6572,2024-05-27T08:00:00.000Z,,21.24,19.59,35.29,,49.04,12.93,17.26,,\nDCEUQ7614,2024-05-27T08:00:00.000Z,,22.56,24.1,36.75,,48.08,5.82,15.58,,\nDGNXV7518,2024-05-27T07:00:00.000Z,,24,26.87,38.31,,53.03,13.43,23.56,,\nDJDVA6572,2024-05-27T07:00:00.000Z,,22.12,20.87,37.05,,52.63,15.48,18.41,,\nDCEUQ7614,2024-05-27T07:00:00.000Z,,22.51,24.45,37.19,,49.7,7.94,16.93,,\nDGNXV7518,2024-05-27T06:00:00.000Z,,18.93,18.93,28.47,,35.41,15.82,24.19,,\nDJDVA6572,2024-05-27T06:00:00.000Z,,17.84,15.96,27.71,,35.49,16,16.88,,\nDCEUQ7614,2024-05-27T06:00:00.000Z,,17.84,17.73,28.21,,33.25,8.49,16.23,,\nDGNXV7518,2024-05-27T05:00:00.000Z,,16.77,17.46,23.91,,28.34,19.04,25.5,,\nDJDVA6572,2024-05-27T05:00:00.000Z,,15.29,14.29,23.01,,27.84,16.97,16.1,,\nDCEUQ7614,2024-05-27T05:00:00.000Z,,16.58,17.61,24.72,,28.23,13.06,18.57,,\nDGNXV7518,2024-05-27T04:00:00.000Z,,16.25,18,23.61,,28.93,11.93,18.82,,\nDJDVA6572,2024-05-27T04:00:00.000Z,,15.19,14.93,22.88,,28.38,11.29,11.03,,\nDCEUQ7614,2024-05-27T04:00:00.000Z,,15.51,17.49,22.56,,25.57,6.57,13.2,,\nDGNXV7518,2024-05-27T03:00:00.000Z,,15.42,17.65,21.71,,26.41,13.73,21.77,,\nDCEUQ7614,2024-05-27T03:00:00.000Z,,12.71,15.4,18.33,,21.23,8.48,16.36,,\nDJDVA6572,2024-05-27T03:00:00.000Z,,13.66,13.87,19.98,,24.24,7.08,10.66,,\nDGNXV7518,2024-05-27T02:00:00.000Z,,13.95,15.46,19.73,,23.43,23.56,35.19,,\nDJDVA6572,2024-05-27T02:00:00.000Z,,13.03,13.09,18.54,,22.1,15.23,21.28,,\nDCEUQ7614,2024-05-27T02:00:00.000Z,,12.53,14.85,18.28,,21.04,13.38,22.4,,\nDGNXV7518,2024-05-27T01:00:00.000Z,,18.66,20.2,26.81,,32.65,21.74,32.54,,\nDJDVA6572,2024-05-27T01:00:00.000Z,,17.07,16.64,25.3,,31.21,26.08,24.96,,\nDCEUQ7614,2024-05-27T01:00:00.000Z,,17.76,19.1,26.13,,29.55,15.05,22.36,,\nDGNXV7518,2024-05-27T00:00:00.000Z,,16.69,18.76,23.78,,28.74,37.77,47.04,,\nDCEUQ7614,2024-05-27T00:00:00.000Z,,17.24,19.35,25.25,,28.83,30.08,32.34,,\nDJDVA6572,2024-05-27T00:00:00.000Z,,15.92,15.29,23.82,,28.48,39.33,33.07,,\nDGNXV7518,2024-05-26T23:00:00.000Z,,17.45,20.17,24.67,,29.33,26.81,39.36,,\nDCEUQ7614,2024-05-26T23:00:00.000Z,,16.53,18.76,24.35,,27.96,16.01,22.69,,\nDJDVA6572,2024-05-26T23:00:00.000Z,,15.74,15.46,23.54,,29.29,26.32,25.93,,\nDGNXV7518,2024-05-26T22:00:00.000Z,,17.8,20.36,24.81,,28.7,19.14,29.35,,\nDJDVA6572,2024-05-26T22:00:00.000Z,,16.52,16.75,24.77,,30.31,22.7,21.78,,\nDCEUQ7614,2024-05-26T22:00:00.000Z,,17.27,20,25.06,,28.24,15.7,21.25,,\nDGNXV7518,2024-05-26T21:00:00.000Z,,16.71,19.71,22.52,,25.54,11.93,20.21,,\nDJDVA6572,2024-05-26T21:00:00.000Z,,16.72,16.94,25,,30.13,14.26,13.24,,\nDCEUQ7614,2024-05-26T21:00:00.000Z,,17.44,20.73,25.11,,28.32,7.35,14.89,,\nDGNXV7518,2024-05-26T20:00:00.000Z,,16.23,19.27,22.23,,25.86,6.03,13.15,,\nDJDVA6572,2024-05-26T20:00:00.000Z,,15.57,16.05,23.31,,28.43,17.99,16.97,,\nDCEUQ7614,2024-05-26T20:00:00.000Z,,16.55,19.74,23.89,,27.07,9.12,16.5,,\nDGNXV7518,2024-05-26T19:00:00.000Z,,15.8,19.11,21.44,,24.83,1.8,5.66,,\nDJDVA6572,2024-05-26T19:00:00.000Z,,15.17,16.01,23.21,,28.82,19.86,16.22,,\nDCEUQ7614,2024-05-26T19:00:00.000Z,,17.46,20.71,25.44,,29.09,12.39,18,,\nDGNXV7518,2024-05-26T18:00:00.000Z,,14.58,19.11,19.6,,24.05,0,-1.96,,\nDJDVA6572,2024-05-26T18:00:00.000Z,,14.91,16.81,21.54,,26.07,17.26,10.36,,\nDCEUQ7614,2024-05-26T18:00:00.000Z,,15.35,19.51,21.53,,24.38,8.66,12.51,,\nDGNXV7518,2024-05-26T17:00:00.000Z,,16.24,21.3,21.46,,25.69,0,-9.98,,\nDJDVA6572,2024-05-26T17:00:00.000Z,,17.65,19.31,25.48,,31.03,14.83,6.56,,\nDCEUQ7614,2024-05-26T17:00:00.000Z,,18.8,23.56,26.6,,30.07,10.73,13.05,,\nDGNXV7518,2024-05-26T16:00:00.000Z,,16.67,20.54,22.02,,25.78,1.47,0.76,,\nDJDVA6572,2024-05-26T16:00:00.000Z,,18.14,19.79,26.08,,31.44,7.37,0.89,,\nDCEUQ7614,2024-05-26T16:00:00.000Z,,18.37,22,26.16,,29.09,4.5,8.51,,\nDGNXV7518,2024-05-26T15:00:00.000Z,,16.15,19.58,21.53,,24.98,0.19,-6.1,,\nDCEUQ7614,2024-05-26T15:00:00.000Z,,16.19,20.13,23.08,,25.98,1.33,4.55,,\nDJDVA6572,2024-05-26T15:00:00.000Z,,15.78,16.99,22.77,,27.31,7.86,2.48,,\nDGNXV7518,2024-05-26T14:00:00.000Z,,14.45,17.68,19.65,,22.8,0,-10.19,,\nDJDVA6572,2024-05-26T14:00:00.000Z,,15.26,16.09,22,,26.31,6.47,0.86,,\nDCEUQ7614,2024-05-26T14:00:00.000Z,,15.35,18.77,21.57,,24.18,1.51,4.11,,\nDGNXV7518,2024-05-26T13:00:00.000Z,,13.64,16.55,18.86,,22.86,3.54,1.42,,\nDJDVA6572,2024-05-26T13:00:00.000Z,,13.79,14.82,20.49,,25.3,2.24,-2.5,,\nDCEUQ7614,2024-05-26T13:00:00.000Z,,14.34,17.69,20.52,,23.91,4.32,6.13,,\nDGNXV7518,2024-05-26T12:00:00.000Z,,13.97,16.12,19.62,,23.98,14.75,19.34,,\nDCEUQ7614,2024-05-26T12:00:00.000Z,,14.31,17.14,20.58,,24.07,8.34,12.73,,\nDJDVA6572,2024-05-26T12:00:00.000Z,,13.92,14.11,20.54,,25.75,8.57,8.97,,\nDGNXV7518,2024-05-26T11:00:00.000Z,,12.74,15.68,18.64,,25.35,20.72,31.21,,\nDCEUQ7614,2024-05-26T11:00:00.000Z,,13.28,16.16,19.53,,23.54,14.47,22.39,,\nDJDVA6572,2024-05-26T11:00:00.000Z,,12.49,13.72,18.71,,25.11,19.71,22.89,,\nDGNXV7518,2024-05-26T10:00:00.000Z,,9.69,12.15,13.39,,16.74,14.63,23.86,,\nDJDVA6572,2024-05-26T10:00:00.000Z,,9.29,11.63,13.96,,19.75,15.6,19.64,,\nDCEUQ7614,2024-05-26T10:00:00.000Z,,10.28,14.11,14.5,,17.79,12.61,19.34,,\nDGNXV7518,2024-05-26T09:00:00.000Z,,10.84,13.1,15.13,,18.7,17.01,29.92,,\nDJDVA6572,2024-05-26T09:00:00.000Z,,10.17,11.35,14.63,,18.79,15.81,22.77,,\nDCEUQ7614,2024-05-26T09:00:00.000Z,,10.68,13.71,15.15,,18.15,11.55,20.63,,\nDGNXV7518,2024-05-26T08:00:00.000Z,,8.56,11.45,11.58,,14.65,20.26,31.5,,\nDJDVA6572,2024-05-26T08:00:00.000Z,,8.22,10.68,11.98,,16.51,16.98,22.44,,\nDCEUQ7614,2024-05-26T08:00:00.000Z,,9.11,13.28,12.63,,15.42,14.97,22.41,,\nDGNXV7518,2024-05-26T07:00:00.000Z,,7.22,10.67,9.95,,13.49,14.91,22.24,,\nDJDVA6572,2024-05-26T07:00:00.000Z,,6.98,9.41,9.86,,13.59,9.54,13.28,,\nDCEUQ7614,2024-05-26T07:00:00.000Z,,7.7,12.49,10.72,,13.62,8.5,15.47,,\nDGNXV7518,2024-05-26T06:00:00.000Z,,6.45,9.47,9.2,,12.05,16.7,24.79,,\nDJDVA6572,2024-05-26T06:00:00.000Z,,6.49,9.4,9.2,,13.08,10.22,14.98,,\nDCEUQ7614,2024-05-26T06:00:00.000Z,,7.19,11.74,9.79,,12.07,9.93,17.42,,\nDGNXV7518,2024-05-26T05:00:00.000Z,,5.59,9.21,7.54,,10.78,14.84,24.39,,\nDJDVA6572,2024-05-26T05:00:00.000Z,,5.01,7.86,7.4,,10.98,13.32,17.29,,\nDCEUQ7614,2024-05-26T05:00:00.000Z,,6.07,10.66,8.41,,10.68,9.37,17.51,,\nDGNXV7518,2024-05-26T04:00:00.000Z,,3.95,7.25,5.55,,8.25,14.79,23.59,,\nDJDVA6572,2024-05-26T04:00:00.000Z,,4.34,7.64,6.39,,10.11,11.77,15.39,,\nDCEUQ7614,2024-05-26T04:00:00.000Z,,4.9,9.68,7.35,,10.02,9.66,17.16,,\nDGNXV7518,2024-05-26T03:00:00.000Z,,2.76,6.52,4.17,,6.95,10.69,18.77,,\nDCEUQ7614,2024-05-26T03:00:00.000Z,,3.77,8.5,5.42,,7.54,8.04,15.08,,\nDJDVA6572,2024-05-26T03:00:00.000Z,,2.83,5.9,4.28,,7.21,11.17,12.89,,\nDGNXV7518,2024-05-26T02:00:00.000Z,,2.3,6.22,3.31,,5.92,8.55,17.15,,\nDJDVA6572,2024-05-26T02:00:00.000Z,,2.97,6.41,4.29,,7.51,10.29,12.45,,\nDCEUQ7614,2024-05-26T02:00:00.000Z,,3.58,8.24,4.93,,6.67,9.4,16.1,,\nDGNXV7518,2024-05-26T01:00:00.000Z,,2.04,5.93,3.09,,5.34,10.37,19.63,,\nDJDVA6572,2024-05-26T01:00:00.000Z,,2.98,6.53,4.48,,7.94,11.56,13.94,,\nDCEUQ7614,2024-05-26T01:00:00.000Z,,3.03,8.18,4.12,,5.91,5.96,14.37,,\nDGNXV7518,2024-05-26T00:00:00.000Z,,1.94,6.34,3.73,,7.19,9.23,17.95,,\nDCEUQ7614,2024-05-26T00:00:00.000Z,,2.36,7.73,3.28,,4.72,6.15,14.04,,\nDJDVA6572,2024-05-26T00:00:00.000Z,,2.14,6.21,3.13,,6.24,11.72,12.57,,\nDGNXV7518,2024-05-25T23:00:00.000Z,,1.3,6.12,2.39,,5.5,4.62,11.96,,\nDCEUQ7614,2024-05-25T23:00:00.000Z,,1.93,7.61,2.94,,4.62,3.16,11.7,,\nDJDVA6572,2024-05-25T23:00:00.000Z,,1.59,5.55,2.59,,5.05,12.16,11.46,,\nDGNXV7518,2024-05-25T22:00:00.000Z,,2.32,6.98,4.17,,7.78,2.92,10.6,,\nDJDVA6572,2024-05-25T22:00:00.000Z,,1.28,5.26,2.17,,4.59,8.74,8.05,,\nDCEUQ7614,2024-05-25T22:00:00.000Z,,1.63,7.6,2.44,,4.14,2.17,9.98,,\nDGNXV7518,2024-05-25T21:00:00.000Z,,0.76,5.36,1.47,,3.64,4.74,13.21,,\nDJDVA6572,2024-05-25T21:00:00.000Z,,0.69,4.74,1.21,,3.74,12.27,12.01,,\nDCEUQ7614,2024-05-25T21:00:00.000Z,,0.84,6.6,1.62,,3.22,5.96,14.02,,\nDGNXV7518,2024-05-25T20:00:00.000Z,,0.06,4.71,0.43,,2.55,0.82,7.95,,\nDJDVA6572,2024-05-25T20:00:00.000Z,,0.23,4.28,0.7,,3.03,12.11,11.39,,\nDCEUQ7614,2024-05-25T20:00:00.000Z,,0.61,6.38,1.17,,2.6,6.94,14.5,,\nDGNXV7518,2024-05-25T19:00:00.000Z,,0.03,4.57,0.43,,2.48,0.58,6.13,,\nDJDVA6572,2024-05-25T19:00:00.000Z,,0.33,4.36,0.85,,3.09,12.89,11.14,,\nDCEUQ7614,2024-05-25T19:00:00.000Z,,0.32,6.27,0.75,,2.23,9.75,16.14,,\nDGNXV7518,2024-05-25T18:00:00.000Z,,0.06,4.81,0.42,,2.49,0,-4.33,,\nDJDVA6572,2024-05-25T18:00:00.000Z,,0.35,4.56,0.85,,3.11,7.02,4.53,,\nDCEUQ7614,2024-05-25T18:00:00.000Z,,0.26,6.36,0.76,,2.23,2.33,6.04,,\nDGNXV7518,2024-05-25T17:00:00.000Z,,0.05,4.64,0.38,,2.49,0,-8,,\nDJDVA6572,2024-05-25T17:00:00.000Z,,0.12,4.09,0.82,,3.07,5.56,2.79,,\nDCEUQ7614,2024-05-25T17:00:00.000Z,,0.12,5.92,0.79,,2.06,0,0.86,,\nDGNXV7518,2024-05-25T16:00:00.000Z,,0.08,4.52,0.4,,2.33,0,-9.11,,\nDJDVA6572,2024-05-25T16:00:00.000Z,,0.05,3.97,0.47,,2.48,2.71,-1.14,,\nDCEUQ7614,2024-05-25T16:00:00.000Z,,0.33,5.86,1.03,,2.34,0.06,1.09,,\nDGNXV7518,2024-05-25T15:00:00.000Z,,0,4.3,0.2,,2.09,0,-7.76,,\nDCEUQ7614,2024-05-25T15:00:00.000Z,,0.22,5.76,0.65,,2.03,0,0.95,,\nDJDVA6572,2024-05-25T15:00:00.000Z,,0.19,3.9,0.41,,2.48,4.4,1.95,,\nDGNXV7518,2024-05-25T14:00:00.000Z,,0.02,3.94,0.08,,1.87,0,-13.59,,\nDJDVA6572,2024-05-25T14:00:00.000Z,,0.17,3.7,0.35,,2.26,2.31,-3.35,,\nDCEUQ7614,2024-05-25T14:00:00.000Z,,0.26,5.58,0.62,,2.05,0.05,2.87,,\nDGNXV7518,2024-05-25T13:00:00.000Z,,0.1,3.33,0.32,,1.84,0,-10.49,,\nDJDVA6572,2024-05-25T13:00:00.000Z,,0.13,3.49,0.31,,2.15,0.06,-7.65,,\nDCEUQ7614,2024-05-25T13:00:00.000Z,,0.48,5.29,0.64,,1.76,0.76,1.79,,\nDGNXV7518,2024-05-25T12:00:00.000Z,,0.25,3.2,0.62,,2.28,0.83,0.46,,\nDCEUQ7614,2024-05-25T12:00:00.000Z,,0.45,5.21,0.79,,2.16,0.11,1.06,,\nDJDVA6572,2024-05-25T12:00:00.000Z,,0.24,3.43,0.42,,2.51,0,-7.73,,\nDGNXV7518,2024-05-25T11:00:00.000Z,,0.12,3.35,0.45,,2.62,4.01,7.48,,\nDCEUQ7614,2024-05-25T11:00:00.000Z,,0.4,5.03,0.88,,2.21,0.27,3.72,,\nDJDVA6572,2024-05-25T11:00:00.000Z,,0.21,3.2,0.71,,2.77,1.51,-0.63,,\nDGNXV7518,2024-05-25T10:00:00.000Z,,0,3.06,0.25,,2.29,8.38,14.4,,\nDJDVA6572,2024-05-25T10:00:00.000Z,,0.03,3.17,0.34,,2.69,8.27,8.26,,\nDCEUQ7614,2024-05-25T10:00:00.000Z,,0.24,4.71,0.6,,1.88,3.09,8.57,,\nDGNXV7518,2024-05-25T09:00:00.000Z,,0,2.92,0.24,,2.24,8.78,15.79,,\nDJDVA6572,2024-05-25T09:00:00.000Z,,0.06,2.95,0.31,,2.55,9.66,12.03,,\nDCEUQ7614,2024-05-25T09:00:00.000Z,,0.06,4.42,0.35,,1.49,6.42,13.3,,\nDGNXV7518,2024-05-25T08:00:00.000Z,,0,2.81,0.1,,1.87,7.2,14.52,,\nDJDVA6572,2024-05-25T08:00:00.000Z,,0.03,2.92,0.2,,2.43,9.32,11.84,,\nDCEUQ7614,2024-05-25T08:00:00.000Z,,0.13,4.51,0.37,,1.6,5.94,13.33,,\nDGNXV7518,2024-05-25T07:00:00.000Z,,0,2.81,0.12,,1.82,6.42,14.18,,\nDJDVA6572,2024-05-25T07:00:00.000Z,,0,2.93,0.27,,2.52,6.66,9.99,,\nDCEUQ7614,2024-05-25T07:00:00.000Z,,0,4.46,0.19,,1.52,4.75,12.67,,\nDGNXV7518,2024-05-25T06:00:00.000Z,,0.06,3.12,0.45,,2.3,8.49,16.85,,\nDJDVA6572,2024-05-25T06:00:00.000Z,,0.21,3.03,0.73,,2.95,9.38,12.25,,\nDCEUQ7614,2024-05-25T06:00:00.000Z,,0.21,4.59,0.51,,1.76,7.34,15.16,,\nDGNXV7518,2024-05-25T05:00:00.000Z,,0.14,3.31,0.42,,2.28,6.5,15.29,,\nDJDVA6572,2024-05-25T05:00:00.000Z,,0.26,3.22,0.95,,3.13,10.42,12.89,,\nDCEUQ7614,2024-05-25T05:00:00.000Z,,0.44,4.8,1.03,,2.19,7.58,15.74,,\nDGNXV7518,2024-05-25T04:00:00.000Z,,0.29,3.95,0.76,,2.83,5.86,15.64,,\nDJDVA6572,2024-05-25T04:00:00.000Z,,0.58,3.68,1.32,,3.61,11.05,13.07,,\nDCEUQ7614,2024-05-25T04:00:00.000Z,,0.6,5.48,1.28,,2.74,7.93,16.12,,\nDGNXV7518,2024-05-25T03:00:00.000Z,,1.2,5.4,2.17,,4.51,6.55,15.84,,\nDCEUQ7614,2024-05-25T03:00:00.000Z,,1.46,6.73,2.53,,4.17,6.79,15.09,,\nDJDVA6572,2024-05-25T03:00:00.000Z,,1.32,4.77,2.53,,4.8,12.55,13.09,,\nDGNXV7518,2024-05-25T02:00:00.000Z,,1.28,5.79,2.35,,4.67,2.42,10.17,,\nDJDVA6572,2024-05-25T02:00:00.000Z,,1.67,5.33,2.7,,4.95,8.66,8.9,,\nDCEUQ7614,2024-05-25T02:00:00.000Z,,3.04,8.72,4.25,,6.11,3.72,11.57,,\nDGNXV7518,2024-05-25T01:00:00.000Z,,1.14,5.56,1.99,,4.03,0.84,6.69,,\nDJDVA6572,2024-05-25T01:00:00.000Z,,1.25,5.06,2.1,,4.28,8.51,6.7,,\nDCEUQ7614,2024-05-25T01:00:00.000Z,,1.87,7.7,2.96,,4.73,3.18,10.06,,\nDGNXV7518,2024-05-25T00:00:00.000Z,,1.4,5.73,2.52,,4.74,0.49,5.45,,\nDCEUQ7614,2024-05-25T00:00:00.000Z,,2.27,7.92,3.57,,5.08,2.3,9.01,,\nDJDVA6572,2024-05-25T00:00:00.000Z,,1.35,5.32,2.5,,4.77,9.07,5.91,,\nDGNXV7518,2024-05-24T23:00:00.000Z,,1.35,6.03,2.22,,4.37,0,3.27,,\nDCEUQ7614,2024-05-24T23:00:00.000Z,,2.25,8.29,3.37,,5.15,0.59,7.18,,\nDJDVA6572,2024-05-24T23:00:00.000Z,,1.18,5.44,2.34,,4.74,8.84,5.06,,\nDGNXV7518,2024-05-24T22:00:00.000Z,,1.71,6.59,2.66,,4.86,0,0.4,,\nDJDVA6572,2024-05-24T22:00:00.000Z,,1.33,5.62,2.39,,4.51,9.32,4.55,,\nDCEUQ7614,2024-05-24T22:00:00.000Z,,3.04,9.36,4.46,,6.47,4.8,9.29,,\nDGNXV7518,2024-05-24T21:00:00.000Z,,1.76,6.74,2.82,,5.1,0,0.41,,\nDJDVA6572,2024-05-24T21:00:00.000Z,,1.51,5.84,2.73,,5.17,14.74,7.73,,\nDCEUQ7614,2024-05-24T21:00:00.000Z,,2.29,8.37,3.51,,5.02,1.32,5.62,,\nDGNXV7518,2024-05-24T20:00:00.000Z,,2.48,7.56,3.5,,5.8,0,-1.21,,\nDJDVA6572,2024-05-24T20:00:00.000Z,,2.71,7.29,4.05,,6.64,12.01,4.55,,\nDCEUQ7614,2024-05-24T20:00:00.000Z,,2.79,9.15,3.95,,5.62,0.42,3.78,,\nDGNXV7518,2024-05-24T19:00:00.000Z,,2.86,7.65,4.18,,6.27,0.02,-3.82,,\nDJDVA6572,2024-05-24T19:00:00.000Z,,2.04,6.4,3.4,,5.78,15.55,6.46,,\nDCEUQ7614,2024-05-24T19:00:00.000Z,,3.72,10.27,5.14,,6.9,2.4,3.61,,\nDGNXV7518,2024-05-24T18:00:00.000Z,,2.85,7.86,4,,6.17,1.72,0.95,,\nDJDVA6572,2024-05-24T18:00:00.000Z,,2.25,6.43,3.64,,5.95,27.14,13.64,,\nDCEUQ7614,2024-05-24T18:00:00.000Z,,3.38,9.7,4.82,,6.49,4.08,6.59,,\nDGNXV7518,2024-05-24T17:00:00.000Z,,2.29,7.15,3.55,,5.86,0.04,-11.45,,\nDJDVA6572,2024-05-24T17:00:00.000Z,,1.84,6.18,3.15,,5.6,21.85,6.46,,\nDCEUQ7614,2024-05-24T17:00:00.000Z,,3.39,9.56,4.7,,6.31,2.25,0.01,,\nDGNXV7518,2024-05-24T16:00:00.000Z,,2.88,7.81,4.16,,6.39,0,-13.66,,\nDJDVA6572,2024-05-24T16:00:00.000Z,,1.77,6.22,3.04,,5.47,18.62,3.23,,\nDCEUQ7614,2024-05-24T16:00:00.000Z,,3.39,9.68,4.61,,6.04,1.39,-4.21,,\nDGNXV7518,2024-05-24T15:00:00.000Z,,3.34,8.33,4.4,,6.74,0,-23.24,,\nDCEUQ7614,2024-05-24T15:00:00.000Z,,3.62,9.81,5.03,,6.69,0,-7.87,,\nDJDVA6572,2024-05-24T15:00:00.000Z,,2.64,6.78,4.17,,6.52,5.14,-8.42,,\nDGNXV7518,2024-05-24T14:00:00.000Z,,3.76,8.67,5.1,,7.28,0,-28.82,,\nDJDVA6572,2024-05-24T14:00:00.000Z,,3.61,7.72,5.5,,8,6.45,-5.88,,\nDCEUQ7614,2024-05-24T14:00:00.000Z,,4.38,10.4,5.87,,7.42,0.93,-5.01,,\nDGNXV7518,2024-05-24T13:00:00.000Z,,3.37,8.06,4.8,,7.27,0,-25.33,,\nDJDVA6572,2024-05-24T13:00:00.000Z,,3.07,6.82,4.75,,7.2,2.75,-10.21,,\nDCEUQ7614,2024-05-24T13:00:00.000Z,,4.61,10.21,6.49,,8.38,2.35,-1.64,,\nDGNXV7518,2024-05-24T12:00:00.000Z,,3.82,7.73,5.36,,7.87,0.38,-10.96,,\nDCEUQ7614,2024-05-24T12:00:00.000Z,,4.41,9.97,6.12,,7.83,2.51,1.61,,\nDJDVA6572,2024-05-24T12:00:00.000Z,,3.54,7.29,5.33,,8.13,3.67,-6.99,,\nDGNXV7518,2024-05-24T11:00:00.000Z,,4.93,8.28,6.75,,9.34,6.9,6.29,,\nDCEUQ7614,2024-05-24T11:00:00.000Z,,6.69,11.88,9.59,,12.55,11,9.18,,\nDJDVA6572,2024-05-24T11:00:00.000Z,,4.16,7.37,6.14,,9.16,4.06,-3.77,,\nDGNXV7518,2024-05-24T10:00:00.000Z,,6.67,9.46,9.37,,12.49,13.65,19.06,,\nDJDVA6572,2024-05-24T10:00:00.000Z,,6.73,9.25,9.96,,14.41,23.57,17.67,,\nDCEUQ7614,2024-05-24T10:00:00.000Z,,7.98,12.2,11.28,,14.11,21.46,20.26,,\nDGNXV7518,2024-05-24T09:00:00.000Z,,6.92,9.32,9.75,,12.67,14.57,24.45,,\nDJDVA6572,2024-05-24T09:00:00.000Z,,6.38,8.77,9.45,,13.92,20.08,19.7,,\nDCEUQ7614,2024-05-24T09:00:00.000Z,,7.37,11.15,10.49,,13.09,12.06,17.43,,\nDGNXV7518,2024-05-24T08:00:00.000Z,,6.83,9.55,9.43,,12.08,13.85,27.21,,\nDJDVA6572,2024-05-24T08:00:00.000Z,,6.12,8.64,8.94,,13.17,18.19,21.71,,\nDCEUQ7614,2024-05-24T08:00:00.000Z,,7.15,10.68,10.05,,12.21,12.04,19.83,,\nDGNXV7518,2024-05-24T07:00:00.000Z,,5.65,8.71,7.87,,10.62,13.01,26.08,,\nDJDVA6572,2024-05-24T07:00:00.000Z,,6.02,8.33,8.74,,12.15,21.8,25.94,,\nDCEUQ7614,2024-05-24T07:00:00.000Z,,6.88,10.59,9.54,,11.66,15.28,22.31,,\nDGNXV7518,2024-05-24T06:00:00.000Z,,3.56,6.99,4.88,,7.32,5.67,13.59,,\nDJDVA6572,2024-05-24T06:00:00.000Z,,3.85,6.51,5.68,,8.57,15.11,15.64,,\nDCEUQ7614,2024-05-24T06:00:00.000Z,,4.69,8.73,6.65,,8.32,11.12,17.6,,\nDGNXV7518,2024-05-24T05:00:00.000Z,,2.94,6.56,4.11,,6.49,1.22,5.56,,\nDJDVA6572,2024-05-24T05:00:00.000Z,,3.34,6.06,5.01,,7.78,6.7,5.28,,\nDCEUQ7614,2024-05-24T05:00:00.000Z,,4.08,8.5,5.61,,7.33,4.88,10.45,,\nDGNXV7518,2024-05-24T04:00:00.000Z,,4.13,7.9,5.85,,8.38,3.29,7.62,,\nDJDVA6572,2024-05-24T04:00:00.000Z,,3.94,7.08,5.67,,8.86,11.56,7.23,,\nDCEUQ7614,2024-05-24T04:00:00.000Z,,5.6,10.03,8.12,,10.07,11.8,15.83,,\n"], 'Columbus Avenue sample');
+try{install([window.SAMPLE_CSV||''],'Columbus Avenue sample (6 sensors)')}catch(e){$('status').textContent='The built-in sample could not be loaded. Import your own CSV files to begin.'}
+setStep(1);
 showTab(location.hash.slice(1),false);
 </script></body></html>
